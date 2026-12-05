@@ -1,9 +1,9 @@
 // ==UserScript==
 // @name         抖音优化
 // @namespace    https://github.com/WhiteSevs/TamperMonkeyScript
-// @version      2026.11.27
+// @version      2026.12.6
 // @author       WhiteSevs
-// @description  视频过滤，包括广告、直播或自定义规则，屏蔽登录弹窗、自定义视频清晰度、禁止自动播放、自动进入全屏、双击进入全屏、屏蔽弹幕和礼物特效、手机模式、自定义视频和评论区背景色等
+// @description  视频过滤，包括广告、直播或自定义规则，屏蔽登录弹窗、自定义视频清晰度、禁止自动播放、自动进入全屏、双击进入全屏、屏蔽弹幕和礼物特效、手机模式、自定义视频和评论区背景色、收藏音乐下载等
 // @license      GPL-3.0-only
 // @icon         data:image/png;base64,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
 // @supportURL   https://github.com/WhiteSevs/TamperMonkeyScript/issues
@@ -43,15 +43,16 @@
   var __getProtoOf = Object.getPrototypeOf;
   var __hasOwnProp = Object.prototype.hasOwnProperty;
   var __copyProps = (to, from, except, desc) => {
-    if ((from && typeof from === "object") || typeof from === "function")
-      for (var keys = __getOwnPropNames(from), i = 0, n = keys.length, key; i < n; i++) {
-        key = keys[i];
-        if (!__hasOwnProp.call(to, key) && key !== except)
+    if ((from && typeof from === "object") || typeof from === "function") {
+      for (let key of __getOwnPropNames(from))
+        if (!__hasOwnProp.call(to, key) && key !== except) {
+          desc = __getOwnPropDesc(from, key);
           __defProp(to, key, {
-            get: ((k) => from[k]).bind(null, key),
-            enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable,
+            get: desc && desc.get && !desc.configurable ? desc.get : () => from[key],
+            enumerable: !desc || desc.enumerable,
           });
-      }
+        }
+    }
     return to;
   };
   var __toESM = (mod, isNodeMode, target) => (
@@ -274,7 +275,7 @@
       let loop = async (isTimeout) => {
         const result = await fn(isTimeout);
         if ((typeof result === "boolean" && result) || isTimeout) {
-          utils$1.workerClearTimeout(timeId);
+          utils.workerClearTimeout(timeId);
           return;
         }
         intervalTimeCount += intervalTime;
@@ -282,7 +283,7 @@
           loop(true);
           return;
         }
-        timeId = utils$1.workerSetTimeout(() => {
+        timeId = utils.workerSetTimeout(() => {
           loop(false);
         }, intervalTime);
       };
@@ -337,7 +338,7 @@
     },
     formatTimeStamp(time, endTime) {
       if (typeof time === "number") {
-        if (time < 0xe8d4a51000) {
+        if (time < 1e12) {
           const padZeroLength = String(Date.now()).length - String(time).length;
           time = time * Math.pow(10, padZeroLength);
         }
@@ -347,7 +348,7 @@
       let timeDifference = new Date(endTime ?? Date.now()).getTime() - oldTime.getTime();
       let days = Math.floor(timeDifference / 864e5);
       if (days > 0) {
-        if (days > 7) result = utils$1.formatTime(oldTime.getTime());
+        if (days > 7) result = utils.formatTime(oldTime.getTime());
         else result = days + "天前";
       } else {
         let leave1 = timeDifference % 864e5;
@@ -424,7 +425,7 @@
     $data: {
       __contentConfig: null,
       get contentConfig() {
-        if (this.__contentConfig == null) this.__contentConfig = new utils$1.Dictionary();
+        if (this.__contentConfig == null) this.__contentConfig = new utils.Dictionary();
         return this.__contentConfig;
       },
       __defaultBottomContentConfig: [],
@@ -469,7 +470,7 @@
             download: fileName,
           })
           .click();
-        utils$1.workerSetTimeout(() => {
+        utils.workerSetTimeout(() => {
           globalThis.URL.revokeObjectURL(blobUrl);
         }, 500);
       };
@@ -535,15 +536,14 @@
             if (typeof _GM_setValues === "function") _GM_setValues(data);
             else
               Object.keys(data).forEach((key) => {
-                const value = data[key];
-                _GM_setValue(key, value);
+                _GM_setValue(key, data[key]);
               });
             qmsg.default.success(translateCallback("配置导入完毕"));
             importEndCallBack?.();
           };
           const importFile = (configText) => {
             return new Promise(async (resolve) => {
-              const data = utils$1.toJSON(configText);
+              const data = utils.toJSON(configText);
               if (Object.keys(data).length === 0) qmsg.default.warning(translateCallback("解析为空配置，不导入"));
               else await updateConfigToStorage(data);
               resolve(true);
@@ -591,7 +591,7 @@
                   text: translateCallback("导入"),
                   callback: async (details) => {
                     const url = details.text;
-                    if (utils$1.isNull(url)) {
+                    if (utils.isNull(url)) {
                       qmsg.default.error(translateCallback("请填入完整的url"));
                       return;
                     }
@@ -644,7 +644,7 @@
           });
         };
         const exportConfig = (
-          fileName = `${SCRIPT_NAME}_panel-setting-${utils$1.formatTime(Date.now(), "yyyy_MM_dd_HH_mm_ss")}.json`,
+          fileName = `${SCRIPT_NAME}_panel-setting-${utils.formatTime(Date.now(), "yyyy_MM_dd_HH_mm_ss")}.json`,
           fileData
         ) => {
           const $alert = __pops__.alert({
@@ -702,7 +702,7 @@
             }
           });
           domUtils.on($exportToClipboard, "click", async () => {
-            if (await utils$1.copy(fileData)) {
+            if (await utils.copy(fileData)) {
               qmsg.default.success(translateCallback("复制成功"));
               $alert.close();
             } else qmsg.default.error(translateCallback("复制失败"));
@@ -790,7 +790,7 @@
       };
       const click_callback = () => {
         let supportURL = _GM_info?.script?.supportURL || _GM_info?.script?.namespace;
-        if (typeof supportURL === "string" && utils$1.isNotNull(supportURL)) window.open(supportURL, "_blank");
+        if (typeof supportURL === "string" && utils.isNotNull(supportURL)) window.open(supportURL, "_blank");
       };
       return [
         {
@@ -943,8 +943,7 @@
     };
     execDestoryFnAndClear = () => {
       for (let index = this.data.destoryFnList.length - 1; index >= 0; index--) {
-        const destoryFnItem = this.data.destoryFnList[index];
-        destoryFnItem();
+        (0, this.data.destoryFnList[index])();
         this.data.destoryFnList.splice(index, 1);
       }
     };
@@ -991,8 +990,7 @@
     destory() {
       this.cacheData = null;
       for (let index = this.callbacks.length - 1; index >= 0; index--) {
-        const cb = this.callbacks[index];
-        cb();
+        (0, this.callbacks[index])();
         this.callbacks.splice(index, 1);
       }
     }
@@ -1117,21 +1115,20 @@
       $panel: null,
       panelContent: [],
       get contentConfigInitDefaultValue() {
-        if (this.__contentConfigInitDefaultValue == null)
-          this.__contentConfigInitDefaultValue = new utils$1.Dictionary();
+        if (this.__contentConfigInitDefaultValue == null) this.__contentConfigInitDefaultValue = new utils.Dictionary();
         return this.__contentConfigInitDefaultValue;
       },
       contentConfigInitDisabledKeys: [],
       get onceExecMenuData() {
-        if (this.__onceExecMenuData == null) this.__onceExecMenuData = new utils$1.Dictionary();
+        if (this.__onceExecMenuData == null) this.__onceExecMenuData = new utils.Dictionary();
         return this.__onceExecMenuData;
       },
       get urlChangeReloadMenuExecOnce() {
-        if (this.__urlChangeReloadMenuExecOnce == null) this.__urlChangeReloadMenuExecOnce = new utils$1.Dictionary();
+        if (this.__urlChangeReloadMenuExecOnce == null) this.__urlChangeReloadMenuExecOnce = new utils.Dictionary();
         return this.__urlChangeReloadMenuExecOnce;
       },
       get onceExecData() {
-        if (this.__onceExecData == null) this.__onceExecData = new utils$1.Dictionary();
+        if (this.__onceExecData == null) this.__onceExecData = new utils.Dictionary();
         return this.__onceExecData;
       },
       get scriptName() {
@@ -1686,7 +1683,7 @@
           domUtils.empty($searchResultWrapper);
         };
         const createSearchResultItem = (pathInfo) => {
-          const searchPath = utils$1.queryProperty(pathInfo, (target) => {
+          const searchPath = utils.queryProperty(pathInfo, (target) => {
             if (target?.next)
               return {
                 isFind: false,
@@ -1731,7 +1728,7 @@
                 }, 5e3);
                 if ($findDeepMenu) {
                   $findDeepMenu.click();
-                  await utils$1.sleep(500);
+                  await utils.sleep(500);
                 } else {
                   qmsg.default.error(translateCallback("未找到对应的二级菜单"));
                   return {
@@ -1759,7 +1756,7 @@
                   const $fold = $findTargetMenu.closest(`.pops-panel-forms-fold[data-fold-enable]`);
                   if ($fold) {
                     $fold.querySelector(".pops-panel-forms-fold-container").click();
-                    await utils$1.sleep(500);
+                    await utils.sleep(500);
                   }
                   scrollToElementAndListen($findTargetMenu, () => {
                     addFlashingClass($findTargetMenu);
@@ -1782,9 +1779,9 @@
               const configItem = configList[index];
               const childViewConfig = configItem.views;
               if (childViewConfig && Array.isArray(childViewConfig)) {
-                const deepMenuPath = utils$1.deepClone(path);
+                const deepMenuPath = utils.deepClone(path);
                 if (configItem.type === "deepMenu") {
-                  const deepNext = utils$1.queryProperty(deepMenuPath, (target) => {
+                  const deepNext = utils.queryProperty(deepMenuPath, (target) => {
                     if (target?.next)
                       return {
                         isFind: false,
@@ -1819,8 +1816,8 @@
                   return configText.match(searchTextRegExp);
                 });
                 if (matchedIndex !== -1) {
-                  const matchedPath = utils$1.deepClone(path);
-                  const deepNext = utils$1.queryProperty(matchedPath, (target) => {
+                  const matchedPath = utils.deepClone(path);
+                  const deepNext = utils.queryProperty(matchedPath, (target) => {
                     if (target?.next)
                       return {
                         isFind: false,
@@ -1842,7 +1839,7 @@
                     },
                   };
                   const pathList = [];
-                  utils$1.queryProperty(matchedPath, (target) => {
+                  utils.queryProperty(matchedPath, (target) => {
                     const name = target?.name;
                     if (typeof name === "string" && name.trim() !== "") pathList.push(name);
                     if (target?.next)
@@ -1888,7 +1885,7 @@
         domUtils.on(
           $searchInput,
           "input",
-          utils$1.debounce((evt2) => {
+          utils.debounce((evt2) => {
             domUtils.preventEvent(evt2);
             const searchText = domUtils.val($searchInput).trim();
             if (searchText === "") {
@@ -2008,10 +2005,10 @@
       defaultValue: false,
     },
   };
-  var utils$1 = _whitesev_utils.default.noConflict();
+  var utils = _whitesev_utils.default.noConflict();
   var domUtils = _whitesev_domutils.default.noConflict();
   var __pops__ = _whitesev_pops.default;
-  var log = new utils$1.Log(_GM_info, _unsafeWindow.console || _monkeyWindow.console);
+  var log = new utils.Log(_GM_info, _unsafeWindow.console || _monkeyWindow.console);
   var SCRIPT_NAME = _GM_info?.script?.name || void 0;
   var AnyTouch = _whitesev_pops.default.fn.Utils.AnyTouch();
   log.config({
@@ -2023,7 +2020,7 @@
   var getPageMaxZIndex = () => {
     const deviation = 100;
     const popsZIndex = _whitesev_pops.default.fn.InstanceUtils.getPopsMaxZIndex()?.zIndex ?? 0;
-    const pointZIndex = utils$1.getMaxZIndexNodeInfoFromPoint()[0]?.zIndex ?? 0;
+    const pointZIndex = utils.getMaxZIndexNodeInfoFromPoint()[0]?.zIndex ?? 0;
     return Math.max(deviation, popsZIndex, pointZIndex);
   };
   qmsg.default.config({
@@ -2075,13 +2072,13 @@
     },
     drag: true,
   });
-  var MenuRegister = new utils$1.GM_Menu({
+  var MenuRegister = new utils.GM_Menu({
     GM_getValue: _GM_getValue,
     GM_setValue: _GM_setValue,
     GM_registerMenuCommand: _GM_registerMenuCommand,
     GM_unregisterMenuCommand: _GM_unregisterMenuCommand,
   });
-  var httpx = new utils$1.Httpx({
+  var httpx = new utils.Httpx({
     xmlHttpRequest: _GM_xmlhttpRequest,
     isConsoleRequestOption: false,
   });
@@ -2098,7 +2095,7 @@
       if (data.type === "onabort") qmsg.default.warning("请求取消", toastConfig);
       else if (data.type === "onerror") {
         const errorString = data.response.error;
-        if (typeof errorString == "string" && utils$1.isNotNull(errorString)) {
+        if (typeof errorString == "string" && utils.isNotNull(errorString)) {
           if (errorString.includes("@connect list"))
             qmsg.default.error("请将该域名添加至@connect: " + data.resolveOption.requestOption.url, {
               ...toastConfig,
@@ -2133,12 +2130,12 @@
   var $ = _whitesev_domutils.default.selector.bind(_whitesev_domutils.default);
   var $$ = _whitesev_domutils.default.selectorAll.bind(_whitesev_domutils.default);
   _whitesev_domutils.default.remove.bind(_whitesev_domutils.default);
-  var cookieManager = new utils$1.CookieManagerService({ baseCookieHandler: "GM_cookie" });
+  var cookieManager = new utils.CookieManagerService({ baseCookieHandler: "GM_cookie" });
   if (!cookieManager.isSupportGM_cookie) {
     if (cookieManager.isSupportCookieStore) cookieManager.setOptions({ baseCookieHandler: "cookieStore" });
     else cookieManager.setOptions({ baseCookieHandler: "document.cookie" });
   }
-  new utils$1.DocumentCookieHandler();
+  new utils.DocumentCookieHandler();
   var _SCRIPT_NAME_ = SCRIPT_NAME || "抖音优化";
   var ApiConfig = {
     BASE_URL: "https://www.douyin.com/",
@@ -2171,17 +2168,17 @@
       };
     },
     getWebId() {
-      return utils$1.toJSON(_unsafeWindow.localStorage.getItem("SysInfo"))["webid"];
+      return utils.toJSON(_unsafeWindow.localStorage.getItem("SysInfo"))["webid"];
     },
     getSecUserId() {
-      return utils$1.toJSON(_unsafeWindow.localStorage.getItem("user_info"))["uid"];
+      return utils.toJSON(_unsafeWindow.localStorage.getItem("user_info"))["uid"];
     },
     async getTtwid() {
       const response = await httpx.post("https://ttwid.bytedance.com/ttwid/union/register/", {
         anonymous: true,
         headers: {
           "Content-Type": "application/json",
-          "User-Agent": utils$1.getRandomPCUA(),
+          "User-Agent": utils.getRandomPCUA(),
         },
         data: {
           region: "cn",
@@ -2207,7 +2204,7 @@
   var DouYinNetWorkHook = {
     __ajaxHooker: null,
     get ajaxHooker() {
-      if (this.__ajaxHooker == null) this.__ajaxHooker = utils$1.ajaxHooker();
+      if (this.__ajaxHooker == null) this.__ajaxHooker = utils.ajaxHooker();
       return this.__ajaxHooker;
     },
     init() {
@@ -2226,7 +2223,7 @@
         const originResponse = request.response;
         request.response = (response) => {
           originResponse && originResponse(response);
-          const data = utils$1.toJSON(response.responseText);
+          const data = utils.toJSON(response.responseText);
           if (typeof data["status_code"] === "number" && data["status_code"] !== 0) {
             data["status_code"] = 0;
             if (typeof data["status_msg"] === "string") data["status_msg"] = "";
@@ -2318,7 +2315,7 @@
       });
       if (localAbTestKey) {
         const abTestDataStr = _unsafeWindow.localStorage.getItem(localAbTestKey);
-        const abTestData = utils$1.toJSON(abTestDataStr);
+        const abTestData = utils.toJSON(abTestDataStr);
         if (abTestData["data"]) {
           abTestData["data"]["exposure_defination"] = {
             val: 1,
@@ -2339,7 +2336,7 @@
         const url = CommonUtil.fixUrl(request.url);
         if (new URL(url).pathname.startsWith("/service/2/abtest_config/"))
           request.response = (response) => {
-            const data = utils$1.toJSON(response.responseText);
+            const data = utils.toJSON(response.responseText);
             if (data["data"]) {
               data["data"]["has_2k"] = {
                 val: 1,
@@ -2372,7 +2369,7 @@
           const recommendResponsePromise = httpx.get(url, {
             anonymous: true,
             headers: {
-              "User-Agent": utils$1.getRandomPCUA(),
+              "User-Agent": utils.getRandomPCUA(),
               Referer: "https://www.douyin.com/?recommend=1",
               Accept: "*/*",
               Cookie: "ttwid=" + ttwid,
@@ -2382,11 +2379,11 @@
             const recommendResponse = await recommendResponsePromise;
             if (!recommendResponse.isSuccess) return;
             const dataText = recommendResponse.data.responseText || "";
-            if (utils$1.isNull(dataText)) {
+            if (utils.isNull(dataText)) {
               log.error("ttwid 返回空 body（被风控）");
               return;
             }
-            const data = utils$1.toJSON(dataText);
+            const data = utils.toJSON(dataText);
             if (data.status_code === 0 && data.aweme_list) response.responseText = dataText;
           };
         }
@@ -3062,8 +3059,8 @@
     isVideoEmptySrc($video) {
       if (
         $video != null &&
-        utils$1.isNull($video.src) &&
-        utils$1.isNull($video.currentSrc) &&
+        utils.isNull($video.src) &&
+        utils.isNull($video.currentSrc) &&
         $video.srcObject == null &&
         !$video.querySelector("source[src]")
       )
@@ -3169,7 +3166,7 @@
       domUtils.onReady(() => {
         domUtils.waitAnyNode(["#slidelist", '#search-content-area ul[data-e2e="scroll-list"]']).then((_$ele) => {
           log.info(`启用观察器观察加载的视频`);
-          const lockFn = new utils$1.LockFunction((observer) => {
+          const lockFn = new utils.LockFunction((observer) => {
             $os = $os || this.selectorRootOSNode();
             if (!$os) {
               log.error("watchVideDataListChange：获取osElement失败");
@@ -3177,7 +3174,7 @@
             }
             callback($os, observer);
           }, 50);
-          utils$1.mutationObserver(document, {
+          utils.mutationObserver(document, {
             config: {
               childList: true,
               subtree: true,
@@ -3269,7 +3266,7 @@
           };
         })
         .filter((it) => it != null);
-      utils$1.sortListByProperty(nodeInViewData, (it) => it.toCenter, false);
+      utils.sortListByProperty(nodeInViewData, (it) => it.toCenter, false);
       return nodeInViewData;
     },
     findUpward($el, selector) {
@@ -3363,7 +3360,7 @@
       Object.freeze(info);
       const getUserInfo = function ($el) {
         const userInfoList = [];
-        const reactFiber = utils$1.getReactInstance($el)?.reactFiber;
+        const reactFiber = utils.getReactInstance($el)?.reactFiber;
         if (reactFiber?.alternate?.return?.memoizedProps?.userInfo)
           userInfoList.push(reactFiber?.alternate?.return?.memoizedProps?.userInfo);
         if (reactFiber?.alternate?.return?.memoizedProps?.userInfo?.userInfo)
@@ -3385,12 +3382,12 @@
       };
       DouYinElementUtil.watchFeedVideoListChange(setLogin);
       domUtils.waitNode("#root div[class*='-os']", WAIT_TIME).then(() => {
-        const lockFn = new utils$1.LockFunction(() => {
+        const lockFn = new utils.LockFunction(() => {
           const $os = DouYinElementUtil.selectorRootOSNode();
           if (!$os) return;
           setLogin($os);
         }, 70);
-        const observer = utils$1.mutationObserver(document.body, {
+        const observer = utils.mutationObserver(document.body, {
           config: {
             subtree: true,
             childList: true,
@@ -3407,10 +3404,10 @@
       if (DouYinRouter.isLive()) {
         log.info("伪装登录：live");
         domUtils.waitNode(`[id^="douyin-header"] div:has(.dy-tip-container)`, WAIT_TIME).then(() => {
-          const lockFn = new utils$1.LockFunction(() => {
+          const lockFn = new utils.LockFunction(() => {
             setLogin($(`[id^="douyin-header"]`));
           }, 70);
-          utils$1.mutationObserver(document.body, {
+          utils.mutationObserver(document.body, {
             config: {
               subtree: true,
               childList: true,
@@ -3424,7 +3421,7 @@
       } else if (DouYinRouter.isSearch()) {
         log.info("伪装登录：search");
         function setUserInfoBySearch($ele) {
-          const reactProps = utils$1.getReactInstance($ele)?.reactProps;
+          const reactProps = utils.getReactInstance($ele)?.reactProps;
           if (typeof reactProps?.children?.[1]?.props?.userInfo?.isLogin === "boolean")
             Reflect.set(reactProps.children[1].props.userInfo, "isLogin", true);
           if (typeof reactProps?.children?.[1]?.props?.isClient === "boolean")
@@ -3435,10 +3432,10 @@
             log.error("#root > div获取失败");
             return;
           }
-          const lockFn = new utils$1.LockFunction(() => {
+          const lockFn = new utils.LockFunction(() => {
             setUserInfoBySearch($rootDiv);
           }, 70);
-          utils$1.mutationObserver(document, {
+          utils.mutationObserver(document, {
             config: {
               subtree: true,
               childList: true,
@@ -3468,7 +3465,7 @@
       log.info("监听登录弹窗并关闭");
       const watchLoginDialogToClose = Panel.getDynamicValue("watchLoginDialogToClose");
       const disguiseLogin = Panel.getDynamicValue("disguiseLogin");
-      const lockFn = new utils$1.LockFunction(() => {
+      const lockFn = new utils.LockFunction(() => {
         if (!watchLoginDialogToClose.value && !disguiseLogin.value) return;
         domUtils.remove(".douyin_login_iframe:has(iframe)");
         const $loginDialog = $('div[id^="login-full-panel-"]');
@@ -3479,7 +3476,7 @@
               'div:has(>svg path[d="M12.7929 22.2426C12.4024 22.6331 12.4024 23.2663 12.7929 23.6568C13.1834 24.0474 13.8166 24.0474 14.2071 23.6568L18.5 19.3639L22.7929 23.6568C23.1834 24.0474 23.8166 24.0474 24.2071 23.6568C24.5976 23.2663 24.5976 22.6331 24.2071 22.2426L19.9142 17.9497L24.1066 13.7573C24.4971 13.3668 24.4971 12.7336 24.1066 12.3431C23.7161 11.9526 23.0829 11.9526 22.6924 12.3431L18.5 16.5355L14.3076 12.3431C13.9171 11.9526 13.2839 11.9526 12.8934 12.3431C12.5029 12.7336 12.5029 13.3668 12.8934 13.7573L17.0858 17.9497L12.7929 22.2426Z"])'
             );
           if ($loginDialogCloseBtn) {
-            const onClick = utils$1.getReactInstance($loginDialogCloseBtn)?.reactProps?.onClick;
+            const onClick = utils.getReactInstance($loginDialogCloseBtn)?.reactProps?.onClick;
             if (typeof onClick === "function") {
               onClick(new Event("click"));
               log.success(`调用onClick触发关闭弹窗`);
@@ -3495,13 +3492,13 @@
         }
         const $ohterDialog = $("body > div > div:contains('为保障更好的访问体验，请在登录后继续使用抖音')");
         if ($ohterDialog) {
-          const onClick = utils$1.getReactInstance($ohterDialog)?.reactProps?.onClick;
+          const onClick = utils.getReactInstance($ohterDialog)?.reactProps?.onClick;
           if (typeof onClick === "function") onClick(new Event("click"));
           else
             log.error("监听到【为保障更好的访问体验，请在登录后继续使用抖音】但是关闭失败，原因：未获取到onClick函数");
         }
       });
-      const observer = utils$1.mutationObserver(document, {
+      const observer = utils.mutationObserver(document, {
         config: {
           subtree: true,
           childList: true,
@@ -3521,7 +3518,7 @@
       ];
     },
     watchCommentDialogToClose() {
-      const lockFn = new utils$1.LockFunction(() => {
+      const lockFn = new utils.LockFunction(() => {
         const $cardLoginGuide = $('[id^="related-video-card-login-guide"]');
         if (!$cardLoginGuide) return;
         const $close = $cardLoginGuide.querySelector(".related-video-card-login-guide__footer-close");
@@ -3531,7 +3528,7 @@
         }
         $close.click();
       });
-      const observer = utils$1.mutationObserver(document, {
+      const observer = utils.mutationObserver(document, {
         config: {
           subtree: true,
           childList: true,
@@ -3613,7 +3610,7 @@
     execMessageFilterWithNode(messageQueue) {
       for (let index = 0; index < messageQueue.length; index++) {
         const $danmu = messageQueue[index];
-        const react = utils$1.getReactInstance($danmu);
+        const react = utils.getReactInstance($danmu);
         const messageIns =
           react?.reactFiber?.return?.memoizedProps?.message ||
           react?.reactFiber?.memoizedProps?.children?.props?.children?.props?.message ||
@@ -3679,12 +3676,12 @@
   var DouYinLiveMessage = {
     filterMessage() {
       log.info("消息过滤");
-      const lockFn = new utils$1.LockFunction(() => {
+      const lockFn = new utils.LockFunction(() => {
         if (!DouYinRouter.isLive()) return;
         DouYinLiveMessageFilter.change();
       });
       DouYinLiveMessageFilter.init();
-      const observer = utils$1.mutationObserver(document.body, {
+      const observer = utils.mutationObserver(document.body, {
         config: {
           childList: true,
           subtree: true,
@@ -3828,8 +3825,7 @@
         const fn = args[0];
         const timeout = args[1];
         for (let index = 0; index < that.$data.setTimeout.length; index++) {
-          const item = that.$data.setTimeout[index];
-          const result = item(fn, timeout);
+          const result = (0, that.$data.setTimeout[index])(fn, timeout);
           if (typeof result === "boolean" && !result) return;
           if (typeof result === "function") {
             args[0] = result;
@@ -3849,8 +3845,7 @@
         const fn = args[0];
         const timeout = args[1];
         for (let index = 0; index < that.$data.setInterval.length; index++) {
-          const item = that.$data.setInterval[index];
-          const result = item(fn, timeout);
+          const result = (0, that.$data.setInterval[index])(fn, timeout);
           if (typeof result === "boolean" && !result) return;
           if (typeof result === "function") {
             args[0] = result;
@@ -3949,8 +3944,7 @@
         const key = args[1];
         const attributes = args[2];
         for (let index = 0; index < that.$data.defineProperty.length; index++) {
-          const item = that.$data.defineProperty[index];
-          const result = item(target, key, attributes);
+          const result = (0, that.$data.defineProperty[index])(target, key, attributes);
           if (result != null) {
             args[0] = result.target;
             args[1] = result.key;
@@ -3990,8 +3984,7 @@
                 if (typeof fn === "function")
                   args[0][1][keyName] = function (...args2) {
                     const result = fn.call(this, ...args2);
-                    const exports = args2[0];
-                    args2[0] = handler(exports);
+                    args2[0] = handler(args2[0]);
                     return result;
                   };
               });
@@ -4066,9 +4059,9 @@
               if (option.code === "KeyZ") return true;
               if (option.code !== "Space") return;
               if (DouYinRouter.isChat() || DouYinRouter.isLive()) return;
-              utils$1.workerClearTimeout(timeId);
+              utils.workerClearTimeout(timeId);
               if (isIgnore()) return;
-              timeId = utils$1.workerSetTimeout(() => {
+              timeId = utils.workerSetTimeout(() => {
                 const videosInViewVideoList = DouYinElementUtil.getInViewVideo();
                 const playInViewList = DouYinElementUtil.getInViewPlayButton();
                 if (!videosInViewVideoList.length && !playInViewList.length) {
@@ -4247,7 +4240,7 @@
               code: ["KeyE"],
             }
           );
-          keyboardConfigList = utils$1.uniqueArray(keyboardConfigList, otherKeyboardConfigList, (it1, it2) => {
+          keyboardConfigList = utils.uniqueArray(keyboardConfigList, otherKeyboardConfigList, (it1, it2) => {
             return it1.code.toSorted().toString() === it2.code.toSorted().toString();
           });
         }
@@ -5035,7 +5028,7 @@
               inst: null,
               $el: $target,
             };
-          const reactInst = utils$1.getReactInstance($target);
+          const reactInst = utils.getReactInstance($target);
           if (reactInst == null)
             return {
               status: false,
@@ -5056,7 +5049,7 @@
             $el: $target,
           };
         };
-        utils$1
+        utils
           .waitPropertyByInterval(
             () => {
               return getTarget();
@@ -5312,7 +5305,7 @@
       ];
     },
     blockClickUpdateReminder() {
-      const lockFn = new utils$1.LockFunction(() => {
+      const lockFn = new utils.LockFunction(() => {
         const $reminder = $$(".basePlayerContainer div:has(>div>div):contains('及时接收作品更新提醒')");
         if ($reminder.length) {
           for (const $reminderItem of $reminder) {
@@ -5323,7 +5316,7 @@
           log.success(`【屏蔽】及时接收作品更新提醒`);
         }
       });
-      utils$1.mutationObserver(document, {
+      utils.mutationObserver(document, {
         config: {
           subtree: true,
           childList: true,
@@ -6093,11 +6086,11 @@
     },
     watchAndRemoveFullScreenTip() {
       log.info(`【屏蔽】ESC或Y可退出网页全屏`);
-      const lockFn = new utils$1.LockFunction(() => {
+      const lockFn = new utils.LockFunction(() => {
         if (DouYinRouter.isLive()) return;
         domUtils.remove('body>div:has(>div:only-child)[style*="z-index"]:not(.semi-portal):contains("可退出网页全屏")');
       });
-      const observer = utils$1.mutationObserver(document.body, {
+      const observer = utils.mutationObserver(document.body, {
         config: { childList: true },
         immediate: true,
         callback: () => {
@@ -6165,7 +6158,7 @@
     result.push(() => {
       Panel.removeValueChangeListener(listenerId);
     });
-    const lockFn = new utils$1.LockFunction(() => {
+    const lockFn = new utils.LockFunction(() => {
       selectors.forEach((selector) => {
         const $el = $(`${selector.trim()}:not([${DouYinVideoElementAutoHideInjectAttr}])`);
         if (!$el) return;
@@ -6214,7 +6207,7 @@
         });
       });
     });
-    const observer = utils$1.mutationObserver(document.body || document.documentElement, {
+    const observer = utils.mutationObserver(document.body || document.documentElement, {
       config: {
         subtree: true,
         childList: true,
@@ -6340,10 +6333,10 @@
     translateKeyboardValueToButtonText(keyboardValue) {
       let result = "";
       keyboardValue.ohterCodeList.forEach((ohterCodeKey) => {
-        result += utils$1.stringTitleToUpperCase(ohterCodeKey, true) + " + ";
+        result += utils.stringTitleToUpperCase(ohterCodeKey, true) + " + ";
       });
-      if (keyboardValue.keyName === " ") result += utils$1.stringTitleToUpperCase("space");
-      else result += utils$1.stringTitleToUpperCase(keyboardValue.keyName);
+      if (keyboardValue.keyName === " ") result += utils.stringTitleToUpperCase("space");
+      else result += utils.stringTitleToUpperCase(keyboardValue.keyName);
       return result;
     }
     getShowText(key, defaultShowText) {
@@ -7123,7 +7116,7 @@
       };
       const importFile = (subscribeText) => {
         return new Promise(async (resolve) => {
-          const data = utils$1.toJSON(subscribeText);
+          const data = utils.toJSON(subscribeText);
           if (!Array.isArray(data)) {
             log.error(data);
             qmsg.default.error("导入失败，格式不符合（不是数组）", { consoleLogContent: true });
@@ -7181,7 +7174,7 @@
               text: "导入",
               callback: async (details) => {
                 const url = details.text;
-                if (utils$1.isNull(url)) {
+                if (utils.isNull(url)) {
                   qmsg.default.error("请填入完整的url");
                   return;
                 }
@@ -7225,7 +7218,7 @@
       domUtils.on($clipboard, "click", async (event) => {
         domUtils.preventEvent(event);
         $alert.close();
-        const clipboardInfo = await utils$1.getClipboardInfo();
+        const clipboardInfo = await utils.getClipboardInfo();
         if (clipboardInfo.error != null) {
           qmsg.default.error(clipboardInfo.error.toString());
           return;
@@ -7270,7 +7263,7 @@
         `,
           html: true,
         },
-        btn: utils$1.assign(
+        btn: utils.assign(
           {
             ok: {
               callback: async () => {
@@ -7558,7 +7551,7 @@
         });
         domUtils.onInput(
           $searchInput,
-          utils$1.debounce(async () => {
+          utils.debounce(async () => {
             await execFilter(false);
           })
         );
@@ -7904,7 +7897,7 @@
         data.isFollow = Boolean(authorInfo?.follow_status);
         if (typeof awemeInfoWithNetWork.create_time === "number") {
           data.createTime = awemeInfoWithNetWork.create_time;
-          if (data.createTime > 0 && data.createTime < 0xe8d4a51000) data.createTime = data.createTime * 1e3;
+          if (data.createTime > 0 && data.createTime < 1e12) data.createTime = data.createTime * 1e3;
         }
         data.isAds = [
           () => {
@@ -7916,7 +7909,7 @@
           () => {
             if (
               typeof awemeInfoWithNetWork?.raw_ad_data === "string" &&
-              utils$1.isNotNull(awemeInfoWithNetWork.raw_ad_data)
+              utils.isNotNull(awemeInfoWithNetWork.raw_ad_data)
             ) {
               if (showLog) log.success("广告: raw_ad_data is not null");
               return true;
@@ -7924,9 +7917,9 @@
           },
           () => {
             if (typeof awemeInfoWithNetWork?.web_raw_data === "string") {
-              const web_raw_data = utils$1.toJSON(awemeInfoWithNetWork?.web_raw_data);
+              const web_raw_data = utils.toJSON(awemeInfoWithNetWork?.web_raw_data);
               if (typeof web_raw_data?.brand_ad === "string") {
-                const is_ad = utils$1.toJSON(web_raw_data.brand_ad)?.is_ad;
+                const is_ad = utils.toJSON(web_raw_data.brand_ad)?.is_ad;
                 if (is_ad) {
                   if (showLog) log.success("广告: web_raw_data.brand_ad.is_ad is " + is_ad);
                   return true;
@@ -7940,7 +7933,7 @@
           if (showLog) log.success("直播间: cell_room is not null");
           let rawdata;
           if (typeof awemeInfoWithNetWork.cell_room.rawdata === "string")
-            rawdata = utils$1.toJSON(awemeInfoWithNetWork.cell_room.rawdata);
+            rawdata = utils.toJSON(awemeInfoWithNetWork.cell_room.rawdata);
           if (typeof rawdata == "object" && rawdata != null) {
             data.liveStreamRoomId = rawdata?.owner?.web_rid;
             data.liveStreamRoomTitle = rawdata?.title;
@@ -7989,7 +7982,7 @@
           if (data.seriesInfoName != null && series_content_types != null) data.isSeriesInfo = true;
         }
         const mixInfo = awemeInfoWithNetWork?.mix_info;
-        if (typeof mixInfo === "object" && utils$1.isNotNull(mixInfo)) {
+        if (typeof mixInfo === "object" && utils.isNotNull(mixInfo)) {
           data.mixInfoName = mixInfo?.mix_name;
           data.mixInfoDesc = mixInfo?.desc;
         }
@@ -8004,14 +7997,14 @@
               Array.isArray(url_list) &&
               url_list.length > 0 &&
               typeof url_list[0] === "string" &&
-              utils$1.isNotNull(url_list[0])
+              utils.isNotNull(url_list[0])
             )
               url = url_list[0];
             if (
               Array.isArray(url_list) &&
               url_list.length > 0 &&
               typeof url_list[0] === "string" &&
-              utils$1.isNotNull(url_list[0])
+              utils.isNotNull(url_list[0])
             )
               backUrl.push(
                 ...url_list
@@ -8057,7 +8050,7 @@
             if (item.url.startsWith("http:")) item.url = item.url.replace("http:", "");
             return item;
           });
-          utils$1.sortListByProperty(data, (it) => it.width);
+          utils.sortListByProperty(data, (it) => it.width);
           return data;
         };
         if (data.isPicture) {
@@ -8075,7 +8068,7 @@
                 coverUrlList != null &&
                 Array.isArray(coverUrlList) &&
                 typeof coverUrlList[0] === "string" &&
-                utils$1.isNotNull(coverUrlList[0])
+                utils.isNotNull(coverUrlList[0])
               )
                 cover = coverUrlList[0];
               const videoBitRateListData = it?.video?.bit_rate;
@@ -8101,7 +8094,7 @@
         data.suggestWord = [...new Set(data.suggestWord)];
         const authorAccountCertInfoInsStr = authorInfo?.account_cert_info;
         if (typeof authorAccountCertInfoInsStr === "string") {
-          const authorAccountCertInfoJSON = utils$1.toJSON(authorAccountCertInfoInsStr);
+          const authorAccountCertInfoJSON = utils.toJSON(authorAccountCertInfoInsStr);
           if (typeof authorAccountCertInfoJSON.label_text === "string")
             data.authorAccountCertInfo = authorAccountCertInfoJSON.label_text;
         }
@@ -8120,8 +8113,8 @@
         }
         let cover = "";
         const coverUrlList = awemeInfoWithNetWork?.video?.cover?.url_list;
-        if (typeof cover !== "string" || utils$1.isNull(cover)) {
-          if (Array.isArray(coverUrlList) && typeof coverUrlList[0] === "string" && utils$1.isNotNull(coverUrlList[0]))
+        if (typeof cover !== "string" || utils.isNull(cover)) {
+          if (Array.isArray(coverUrlList) && typeof coverUrlList[0] === "string" && utils.isNotNull(coverUrlList[0]))
             cover = coverUrlList[0];
         }
         const videoBitRateListData = awemeInfoWithNetWork?.video?.bit_rate;
@@ -8160,7 +8153,7 @@
         data.isFollow = Boolean(authorInfo?.followStatus);
         if (typeof awemeInfoWithDOM.createTime === "number") {
           data.createTime = awemeInfoWithDOM.createTime;
-          if (data.createTime > 0 && data.createTime < 0xe8d4a51000) data.createTime = data.createTime * 1e3;
+          if (data.createTime > 0 && data.createTime < 1e12) data.createTime = data.createTime * 1e3;
         }
         data.isAds = [
           () => {
@@ -8170,7 +8163,7 @@
             }
           },
           () => {
-            if (typeof awemeInfoWithDOM?.rawAdData === "string" && utils$1.isNotNull(awemeInfoWithDOM.rawAdData)) {
+            if (typeof awemeInfoWithDOM?.rawAdData === "string" && utils.isNotNull(awemeInfoWithDOM.rawAdData)) {
               if (showLog) log.success("广告: rawAdData is not null");
               return true;
             }
@@ -8240,7 +8233,7 @@
           if (data.seriesInfoName != null && seriesContentTypes != null) data.isSeriesInfo = true;
         }
         let mixInfo = awemeInfoWithDOM?.mixInfo;
-        if (typeof mixInfo === "object" && utils$1.isNotNull(mixInfo)) {
+        if (typeof mixInfo === "object" && utils.isNotNull(mixInfo)) {
           data.mixInfoName = mixInfo?.mixName;
           data.mixInfoDesc = mixInfo?.desc;
         }
@@ -8255,7 +8248,7 @@
               Array.isArray(item) &&
               url_list.length > 0 &&
               typeof url_list[0] === "string" &&
-              utils$1.isNotNull(url_list[0])
+              utils.isNotNull(url_list[0])
             )
               backUrl.push(
                 ...url_list
@@ -8301,7 +8294,7 @@
             if (item.url.startsWith("http:")) item.url = item.url.replace("http:", "");
             return item;
           });
-          utils$1.sortListByProperty(data, (it) => it.width);
+          utils.sortListByProperty(data, (it) => it.width);
           return data;
         };
         if (data.isPicture) {
@@ -8318,7 +8311,7 @@
                 coverUrlList != null &&
                 Array.isArray(coverUrlList) &&
                 typeof coverUrlList[0] === "string" &&
-                utils$1.isNotNull(coverUrlList[0])
+                utils.isNotNull(coverUrlList[0])
               )
                 cover = coverUrlList[0];
               const videoBitRateListData = it?.video?.bitRateList;
@@ -8359,8 +8352,8 @@
         }
         let cover = "";
         const coverUrlList = awemeInfoWithDOM?.video?.coverUrlList;
-        if (typeof cover !== "string" || utils$1.isNull(cover)) {
-          if (Array.isArray(coverUrlList) && typeof coverUrlList[0] === "string" && utils$1.isNotNull(coverUrlList[0]))
+        if (typeof cover !== "string" || utils.isNull(cover)) {
+          if (Array.isArray(coverUrlList) && typeof coverUrlList[0] === "string" && utils.isNotNull(coverUrlList[0]))
             cover = coverUrlList[0];
         }
         const videoBitRateListData = awemeInfoWithDOM?.video?.bitRateList;
@@ -8389,8 +8382,8 @@
         if (this.$data.handlerFunctionMap.has(ruleDynamicOption.ruleValue))
           handlerFunction = this.$data.handlerFunctionMap.get(ruleDynamicOption.ruleValue);
         else {
-          handlerFunction = utils$1.createFunction("data", ruleDynamicOption.ruleValue, true).bind({
-            utils: utils$1,
+          handlerFunction = utils.createFunction("data", ruleDynamicOption.ruleValue, true).bind({
+            utils,
             DOMUtils: _whitesev_domutils.default,
             httpx,
             Qmsg: qmsg.default,
@@ -8648,7 +8641,7 @@
           request.response = async (response) => {
             const filterRules = this.getFilterRules(scopeName);
             if (!filterRules.length) return;
-            const data = utils$1.toJSON(response.responseText);
+            const data = utils.toJSON(response.responseText);
             const aweme_list = data.aweme_list;
             if (Array.isArray(aweme_list)) {
               const filterInfo = {
@@ -8677,7 +8670,7 @@
           request.response = async (response) => {
             const filterRules = this.getFilterRules(scopeName);
             if (!filterRules.length) return;
-            const data = utils$1.toJSON(response.responseText);
+            const data = utils.toJSON(response.responseText);
             const aweme_list = data.data;
             if (Array.isArray(aweme_list)) {
               const filterInfo = {
@@ -8709,7 +8702,7 @@
           request.response = async (response) => {
             const filterRules = this.getFilterRules(scopeName);
             if (!filterRules.length) return;
-            const data = utils$1.toJSON(response.responseText);
+            const data = utils.toJSON(response.responseText);
             const cards = data["cards"];
             if (Array.isArray(cards)) {
               const filterInfo = {
@@ -8718,7 +8711,7 @@
               };
               for (let index = 0; index < cards.length; index++) {
                 const awemeItem = cards[index];
-                const awemeInfo = utils$1.toJSON(awemeItem?.["aweme"] || "{}");
+                const awemeInfo = utils.toJSON(awemeItem?.["aweme"] || "{}");
                 const filterResult = await filterBase.checkAwemeInfoIsFilter(filterRules, awemeInfo, "network");
                 checkFilterCallBack(filterResult);
                 if (filterResult.isFilter) {
@@ -8739,7 +8732,7 @@
           request.response = async (response) => {
             const filterRules = this.getFilterRules(scopeName);
             if (!filterRules.length) return;
-            const data = utils$1.toJSON(response.responseText);
+            const data = utils.toJSON(response.responseText);
             const aweme_list = data["data"];
             if (Array.isArray(aweme_list)) {
               const filterInfo = {
@@ -8787,7 +8780,7 @@
           request.response = async (response) => {
             const filterRules = this.getFilterRules(scopeName);
             if (!filterRules.length) return;
-            const data = utils$1.toJSON(response.responseText);
+            const data = utils.toJSON(response.responseText);
             const awemeInfo = data["aweme_detail"];
             if (typeof awemeInfo === "object" && awemeInfo != null) {
               const filterResult = await filterBase.checkAwemeInfoIsFilter(filterRules, awemeInfo, "network");
@@ -8824,7 +8817,7 @@
     addParseButton() {
       const filterBase = new DouYinVideoFilterBase();
       const onClick = async ($container) => {
-        const reactFiber = utils$1.getReactInstance($container)?.reactFiber;
+        const reactFiber = utils.getReactInstance($container)?.reactFiber;
         const awemeInfo =
           reactFiber?.return?.memoizedProps?.awemeInfo ||
           reactFiber?.return?.return?.memoizedProps?.awemeInfo ||
@@ -8966,7 +8959,7 @@
         }
         return $btn;
       };
-      const lockFn = new utils$1.LockFunction(() => {
+      const lockFn = new utils.LockFunction(() => {
         if (DouYinRouter.isLive()) return;
         let enableVideoDonloadBtn = Panel.getValue("dy-video-downloader-addDownloadButton");
         $$(
@@ -9017,7 +9010,7 @@
             $$('[data-e2e="feed-live"] .douyin-player-controls-right:not(:has(.gm-video-filter-parse-btn))')
           ),
         ].forEach(($xgRightGrid) => {
-          if (!utils$1.isVisible($xgRightGrid, false)) return;
+          if (!utils.isVisible($xgRightGrid, false)) return;
           const $gmFilterParseBtn = createButton(false);
           domUtils.on($gmFilterParseBtn, "click", async (event) => {
             domUtils.preventEvent(event);
@@ -9031,7 +9024,7 @@
           domUtils.prepend($xgRightGrid, $gmFilterParseBtn);
         });
       });
-      const observer = utils$1.mutationObserver(document, {
+      const observer = utils.mutationObserver(document, {
         config: {
           subtree: true,
           childList: true,
@@ -9294,10 +9287,8 @@
                 addDynamicElementItem();
               });
               if (Array.isArray(data.dynamicData))
-                for (let index = 0; index < data.dynamicData.length; index++) {
-                  const moreDataItem = data.dynamicData[index];
-                  addDynamicElementItem(moreDataItem);
-                }
+                for (let index = 0; index < data.dynamicData.length; index++)
+                  addDynamicElementItem(data.dynamicData[index]);
               $fragment.append($enable, $name, $scope, ...createDynamicItemNode(data.data), $dynamicContainer);
               return $fragment;
             },
@@ -9515,7 +9506,7 @@
     },
     getTemplateData() {
       return {
-        uuid: utils$1.generateUUID(),
+        uuid: utils.generateUUID(),
         enable: true,
         name: "",
         data: {
@@ -9527,353 +9518,6 @@
         },
         dynamicData: [],
       };
-    },
-  };
-  var GestureBack = class {
-    isQuiting = false;
-    isEntering = false;
-    pushCount = 0;
-    config;
-    constructor(config) {
-      this.config = config;
-      this.enterGestureBackMode = this.enterGestureBackMode.bind(this);
-      this.quitGestureBackMode = this.quitGestureBackMode.bind(this);
-      this.popStateEvent = this.popStateEvent.bind(this);
-      if (this.config.hash.trim() == "") throw new Error("hash不能为空");
-      if (typeof this.config.backDelayTime !== "number" || isNaN(this.config.backDelayTime))
-        this.config.backDelayTime = 150;
-      if (this.config.win == null) this.config.win = self;
-    }
-    popStateEvent(event) {
-      domUtils.preventEvent(event);
-      if (this.isEntering) return;
-      if (this.isQuiting) return;
-      this.quitGestureBackMode(void 0, true);
-    }
-    fixHash(hash) {
-      if (!hash.startsWith("#")) {
-        if (!hash.startsWith("/")) hash = "/" + hash;
-        hash = "#" + hash;
-      } else if (!hash.startsWith("#/")) hash = hash.replace(/^#/, "#/");
-      return hash;
-    }
-    async enterGestureBackMode(hash) {
-      try {
-        this.isEntering = true;
-        const isAddPushRecord = hash != null;
-        log.success(isAddPushRecord ? "追加手势记录 " + hash : "进入手势模式");
-        let pushUrl = hash ?? this.config.hash;
-        pushUrl = this.fixHash(pushUrl);
-        if (this.config.useUrl)
-          pushUrl =
-            this.config.win.location.origin +
-            this.config.win.location.pathname +
-            this.config.win.location.search +
-            pushUrl;
-        this.config.win.history.pushState({}, "", pushUrl);
-        if (isAddPushRecord) {
-          await _whitesev_utils.default.sleep(this.config.backDelayTime || 150);
-          return;
-        }
-        domUtils.off(this.config.win, "popstate", this.popStateEvent, { capture: true });
-        log.success("监听popstate事件");
-        domUtils.on(this.config.win, "popstate", this.popStateEvent, { capture: true });
-        if (typeof this.config.onEnter == "function") this.config.onEnter();
-      } catch (error) {
-        console.error(error);
-      } finally {
-        this.isEntering = false;
-      }
-    }
-    async quitGestureBackMode(hash = this.config.hash, isFromPopStateEvent = false) {
-      try {
-        this.isQuiting = true;
-        if (typeof this.config.beforeHistoryBackCallBack === "function") {
-          const result = await this.config.beforeHistoryBackCallBack({
-            hash,
-            isFromPopStateEvent,
-          });
-          if (typeof result == "object" && result) {
-            if (result.isPreventDefault) {
-              log.info("取消手势退出");
-              return;
-            }
-          }
-        }
-        log.success("开始检测并退出手势模式");
-        let maxDate = Date.now() + 5e3;
-        hash = this.fixHash(hash);
-        while (1) {
-          if (Date.now() > maxDate) {
-            log.error("未知情况，history.back()失败，无法退出手势模式");
-            break;
-          }
-          if (this.config.win.location.hash == hash) {
-            this.back();
-            log.info("history.back()");
-            await _whitesev_utils.default.sleep(this.config.backDelayTime);
-          } else break;
-        }
-        const configFixHash = this.fixHash(this.config.hash);
-        if (hash != configFixHash) return;
-        log.success("移除popstate事件");
-        domUtils.off(this.config.win, "popstate", this.popStateEvent, { capture: true });
-        if (typeof this.config.afterHistoryBackCallBack === "function")
-          await this.config.afterHistoryBackCallBack({
-            hash,
-            isFromPopStateEvent,
-          });
-        if (typeof this.config.onEnter == "function") this.config.onQuite();
-        log.success("成功完整退出手势模式");
-      } catch (e) {
-        console.error(e);
-      } finally {
-        this.isQuiting = false;
-      }
-    }
-    back() {
-      if (this.config.win.location.hash == "") return false;
-      this.config.win.history.back();
-      return true;
-    }
-  };
-  var mobile_default$1 =
-    '/* 竖屏且高度小于550px */\r\n@media screen and (max-width: 550px) and (orientation: portrait) {\r\n  /* 右侧工具栏放大 */\r\n  .basePlayerContainer .positionBox {\r\n    bottom: 80px !important;\r\n    padding-right: 5px !important;\r\n    scale: unset !important;\r\n    transform: scale3d(1.12, 1.12, 1.12) !important;\r\n  }\r\n  /* 右侧工具栏的svg再放大 */\r\n  .basePlayerContainer .positionBox svg {\r\n    transform: scale3d(1.12, 1.12, 1.12);\r\n  }\r\n  /* 重置关注按钮的scale */\r\n  .basePlayerContainer .positionBox .dy-tip-container div[data-e2e="feed-follow-icon"] svg {\r\n    scale: unset !important;\r\n  }\r\n\r\n  /* 调整顶部搜索框的宽度 */\r\n  #douyin-header\r\n    div[data-click="doubleClick"]\r\n    > div[data-click="doubleClick"]\r\n    > div:has(input[data-e2e="searchbar-input"]) {\r\n    width: 150px;\r\n    padding-right: 0;\r\n    max-width: unset;\r\n    flex: 1;\r\n  }\r\n  /* 搜索框获取焦点时隐藏右侧的菜单 */\r\n  #douyin-header\r\n    div[data-click="doubleClick"]\r\n    > div[data-click="doubleClick"]:has(input[data-e2e="searchbar-input"]:focus)\r\n    [id^="douyin-header-menu"] {\r\n    display: none !important;\r\n  }\r\n  /* 搜索框获取焦点时自动放大宽度 */\r\n  #douyin-header\r\n    div[data-click="doubleClick"]\r\n    > div[data-click="doubleClick"]\r\n    > div:has(input[data-e2e="searchbar-input"]:focus) {\r\n    width: 100vw;\r\n    width: 100dvw;\r\n  }\r\n  /* 搜索页面 搜索详情的宽度、视频结果列表的宽度 */\r\n  #search-content-area > div,\r\n  #search-content-area > div div:has(+ #search-result-container),\r\n  #search-content-area > div #search-result-container {\r\n    width: 100%;\r\n    width: -webkit-fill-available;\r\n    width: -moz-available;\r\n  }\r\n  /* 搜索页面 视频右侧的工具栏缩小 */\r\n  #search-content-area .basePlayerContainer .positionBox {\r\n    bottom: 28px !important;\r\n    transform: scale3d(0.6, 0.6, 0.6) !important;\r\n  }\r\n  /* 搜索页面 搜索出的用户信息换行 */\r\n  #search-content-area #search-result-container ul[data-e2e="scroll-list"] li .search-result-card > div > div {\r\n    flex-wrap: wrap;\r\n  }\r\n  /* 搜索页面 搜索结果筛选选项 综合、视频、用户、直播的超出宽度换行 */\r\n  #search-content-area div:has(> div > div > span[data-key="general"]) {\r\n    overflow: auto;\r\n    gap: 10px;\r\n  }\r\n  /* 搜索页面 搜索结果筛选选项 */\r\n  #search-content-area div:has(> span[data-key="general"]) {\r\n    gap: 10px;\r\n  }\r\n  /* 搜索页面 搜索结果筛选选项弹窗修复 */\r\n  #search-content-area div:has(> div > span[data-key="general"]) {\r\n    position: unset !important;\r\n  }\r\n  /* 搜索页面 搜索结果筛选选项 */\r\n  #search-content-area div:has(> span[data-key="general"]) > * {\r\n    white-space: nowrap !important;\r\n    width: auto !important;\r\n    width: fit-content !important;\r\n    margin-left: 0px !important;\r\n    margin-right: 0px !important;\r\n  }\r\n  /* 去除设置min-width超出浏览器宽度的问题 */\r\n  body {\r\n    min-width: 100% !important;\r\n  }\r\n  /* 去除设置width导致顶部工具栏超出浏览器宽度的问题 */\r\n  #douyin-right-container #douyin-header {\r\n    width: 100%;\r\n  }\r\n  /* 去除设置 */\r\n  #douyin-right-container #douyin-header > div[data-click="doubleClick"] {\r\n    min-width: 100%;\r\n  }\r\n\r\n  /* /video/xxx页面 */\r\n  /* 点赞、评论、分享偏移 */\r\n  div[data-e2e="video-detail"] .leftContainer .basePlayerContainer .positionBox {\r\n    padding-right: 30px !important;\r\n  }\r\n  /* 底部工具栏右侧的按钮 */\r\n  div[data-e2e="video-detail"] .leftContainer .xgplayer.xgplayer-pc .xg-right-grid {\r\n    margin-right: 35px !important;\r\n  }\r\n  /* 评论区全屏 */\r\n  div[data-e2e="video-detail"] .leftContainer > div:has(.comment-mainContent[data-e2e="comment-list"]),\r\n  div[data-e2e="video-detail"] .leftContainer > div > div:has(.comment-mainContent[data-e2e="comment-list"]) {\r\n    width: calc(100dvw - 20px) !important;\r\n  }\r\n\r\n  /* 设置视频区域的高度 */\r\n  #slidelist {\r\n    width: 100%;\r\n    height: calc(100dvh - var(--header-height)) !important;\r\n  }\r\n  /* 修正网页全屏下的视频高度 */\r\n  #slidelist[class*="isCssFullScreen"] {\r\n    height: round(nearest, 100dvh, 1px) !important;\r\n  }\r\n  /* 去除视频区域右侧偏移 */\r\n  .is-mobile-pc div[data-e2e="slideList"] {\r\n    padding-right: 0px !important;\r\n  }\r\n  /* 推荐视频的高度适配 */\r\n  #slidelist .page-recommend-container {\r\n    margin-top: 8px !important;\r\n    margin-bottom: 4px !important;\r\n  }\r\n  /* 网页全屏下的推荐视频的高度适配 */\r\n  #slidelist[class*="isCssFullScreen"] .page-recommend-container {\r\n    margin: 0px !important;\r\n  }\r\n  /* 底部工具栏右侧的按钮不换行显示 */\r\n  #slidelist .page-recommend-container xg-right-grid.xg-right-grid {\r\n    flex-wrap: nowrap;\r\n    white-space: nowrap;\r\n    overflow: auto;\r\n    align-items: start;\r\n    justify-content: start;\r\n    margin: 0px;\r\n  }\r\n}\r\n\r\n/* 横屏且高度小于550px */\r\n@media screen and (max-height: 550px) and (orientation: landscape) {\r\n  /* 右侧工具栏缩小 */\r\n  .basePlayerContainer .positionBox {\r\n    transform: scale(0.95) !important;\r\n    bottom: 42px !important;\r\n    padding-right: 10px !important;\r\n  }\r\n  /* 右侧工具栏的svg再缩小 */\r\n  .basePlayerContainer .positionBox svg {\r\n    transform: scale3d(0.95, 0.95, 0.95);\r\n  }\r\n  /* 修复全屏下不显示视频底部的控制栏 */\r\n  .isCssFullScreen [data-e2e="slideList"] {\r\n    min-height: auto !important;\r\n  }\r\n}\r\n';
-  var portraitCommentSplit_default =
-    '@media screen and (orientation: portrait) {\r\n  #sliderVideo[data-e2e="feed-active-video"],\r\n  #slideMode[data-e2e="feed-active-video"] {\r\n    --comment-height: 60%;\r\n  }\r\n  /* 当前观看的视频 */\r\n  [data-e2e="feed-active-video"]:has([data-comment-show]) .playerContainer {\r\n    height: calc(100% - var(--comment-height)) !important;\r\n  }\r\n}\r\n/* 如果是小屏，则屏蔽以下组件 */\r\n@media screen and (orientation: portrait) and (max-height: 1024px) {\r\n  /* 评论区打开状态 */\r\n  [data-e2e="feed-active-video"]:has([data-comment-show]) {\r\n    /* 右侧工具栏 */\r\n    & .playerContainer .positionBox,\r\n    /* 底部信息区域 */\r\n    & .playerContainer .player-position-box-bottom {\r\n      display: none !important;\r\n    }\r\n  }\r\n}\r\n';
-  var DouYinVideoMobileMode = {
-    init() {
-      Panel.execMenuOnce(["mobileMode", "changeCommentToBottom"], (config) => {
-        return this.changeCommentToBottom();
-      });
-      Panel.execMenuOnce(["mobileMode", "dy-video-gestureBackCloseComment"], () => {
-        return this.gestureBackCloseComment();
-      });
-      Panel.execMenuOnce(["mobileMode", "repairProgressBar"], () => {
-        const result = [];
-        Panel.onceExec("repairProgressBar", () => {
-          result.push(...this.repairVideoProgressBar());
-        });
-        return result;
-      });
-      domUtils.onReady(() => {
-        Panel.execMenuOnce("mobileMode", () => {
-          return this.mobileMode();
-        });
-      });
-    },
-    mobileMode() {
-      log.info("启用手机模式");
-      const result = [];
-      DouYin.initialScale();
-      result.push(addBlockCSS("img#douyin-temp-sidebar"), addStyle(mobile_default$1));
-      Panel.onceExec("repairProgressBar", () => {
-        result.push(...this.repairVideoProgressBar());
-      });
-      if (DouYinRouter.isVideo())
-        result.push(
-          addStyle(`
-            #douyin-right-container .parent-route-container [data-e2e="video-detail"]{
-              min-width: unset !important;
-              padding: 0 10px;
-    
-              & .basePlayerContainer{
-                 min-width: unset !important;
-              }
-              & [data-e2e="detail-video-info"] > div{
-                flex-flow: wrap;
-              }
-            }
-          `)
-        );
-      return result;
-    },
-    changeCommentToBottom() {
-      log.info("自适应评论区");
-      const results = [
-        addStyle(`
-      /* 竖屏样式 */
-      @media screen and (orientation: portrait) {
-         #sliderVideo[data-e2e="feed-active-video"],
-         #slideMode[data-e2e="feed-active-video"]{
-          --comment-height: 75%;
-         }
-        #sliderVideo[data-e2e="feed-video"] #videoSideBar #relatedVideoCard,
-        #sliderVideo[data-e2e="feed-video"] #videoSideCard #relatedVideoCard{
-          display: none !important;
-        }
-        /* 左侧的视频宽度撑满 */
-        #sliderVideo[data-e2e] .playerContainer,
-        #slideMode[data-e2e] .playerContainer{
-          width: 100% !important;
-        }
-        /* 右侧的评论区宽度撑满，position使用absolute */
-        #sliderVideo[data-e2e="feed-active-video"] #videoSideBar:has(#relatedVideoCard),
-        #slideMode[data-e2e="feed-active-video"] #videoSideBar:has(#relatedVideoCard),
-        #sliderVideo[data-e2e="feed-active-video"] #videoSideCard:has(#relatedVideoCard),
-        #slideMode[data-e2e="feed-active-video"] #videoSideCard:has(#relatedVideoCard){
-          width: 100%;
-          height: var(--comment-height);
-          left: 0;
-          right: 0;
-          bottom: 0;
-          background-color: rgba(0, 0, 0, 0.9);
-          transition: height .15s linear !important;
-          position: absolute;
-        }
-      }
-		`),
-        addStyle(portraitCommentSplit_default),
-      ];
-      const lockFn = new utils$1.LockFunction(async () => {
-        if (DouYinUtils.isVerticalScreen()) return;
-        const $comment = $('[data-e2e="feed-active-video"] #videoSideCard');
-        if (!$comment) return;
-        const width = domUtils.width($comment, true);
-        const opacity = domUtils.css($comment, "opacity");
-        if (width && opacity != "0") $comment.setAttribute("data-comment-show", "");
-        else $comment.removeAttribute("data-comment-show");
-      }, 100);
-      const observer = utils$1.mutationObserver(document, {
-        config: {
-          childList: true,
-          subtree: true,
-          attributes: true,
-          attributeFilter: ["class"],
-        },
-        immediate: true,
-        callback: (mutations) => {
-          lockFn.run(mutations);
-        },
-      });
-      const visibilityChangeListener = domUtils.on(document, "visibilitychange", () => {
-        if (!document.hidden) lockFn.run();
-      });
-      const pageChangeListener = domUtils.on(
-        window,
-        ["resize", "pageshow"],
-        () => {
-          lockFn.run();
-        },
-        { passive: true }
-      );
-      results.push(() => {
-        observer.disconnect();
-        visibilityChangeListener.off();
-        pageChangeListener.off();
-      });
-      return results;
-    },
-    gestureBackCloseComment() {
-      log.info(`手势返回关闭评论区`);
-      const gestureback = new GestureBack({
-        hash: DouYinGestureBackHashConfig.videoCommentDrawer,
-        useUrl: true,
-        beforeHistoryBackCallBack(isUrlChange) {
-          if (isUrlChange) closeComment();
-        },
-      });
-      const $closeSelector = `#relatedVideoCard .semi-tabs + div svg:has(path[d="M22.133 23.776a1.342 1.342 0 1 0 1.898-1.898l-4.112-4.113 4.112-4.112a1.342 1.342 0 0 0-1.898-1.898l-4.112 4.112-4.113-4.112a1.342 1.342 0 1 0-1.898 1.898l4.113 4.112-4.113 4.113a1.342 1.342 0 0 0 1.898 1.898l4.113-4.113 4.112 4.113z"])`;
-      function closeComment() {
-        const $close = $($closeSelector);
-        if ($close) {
-          const rect = utils$1.getReactInstance($close);
-          if (rect) {
-            const fn = rect.reactProps?.onClick;
-            if (typeof fn === "function") fn();
-            else qmsg.default.error("调用关闭评论区按钮的onClick函数失败");
-          } else qmsg.default.error("获取关闭评论区按钮react信息失败");
-        } else qmsg.default.error("未找到关闭评论区的按钮");
-      }
-      const result1 = domUtils.on(
-        document,
-        "click",
-        `.xgplayer div[data-e2e="feed-comment-icon"]`,
-        () => {
-          log.info(`手势 => 打开评论区`);
-          domUtils.waitNode($closeSelector, 1e4).then(($el) => {
-            if (!$el) return;
-            log.info(`手势 => 评论区出现`);
-            gestureback.enterGestureBackMode();
-          });
-        },
-        {
-          capture: true,
-          overrideTarget: false,
-        }
-      );
-      const result2 = domUtils.on(
-        document,
-        "click",
-        $closeSelector,
-        () => {
-          log.info(`手势 => 关闭评论区`);
-          gestureback.quitGestureBackMode();
-        },
-        {
-          capture: true,
-          overrideTarget: false,
-        }
-      );
-      return [result1.off, result2.off];
-    },
-    repairVideoProgressBar() {
-      log.info("修复进度条按钮");
-      const result = [
-        addStyle(`
-          /* 禁止触发touch事件，因为会影响到按钮点击不到 */
-          @media screen and (max-width: 600px) and (orientation: portrait),
-            screen and (max-height: 600px) and (orientation: landscape) {
-            xg-outer,
-            xg-inners {
-              pointer-events: none;
-            }
-          }
-          `),
-      ];
-      const mobileMode = Panel.getDynamicValue("mobileMode");
-      const repairProgressBar = Panel.getDynamicValue("repairProgressBar");
-      result.push(mobileMode.destory, repairProgressBar.destory);
-      const checkEnable = () => {
-        return mobileMode.value || repairProgressBar.value;
-      };
-      const isMobile = () => {
-        if (DouYinUtils.isVerticalScreen()) return window.innerWidth <= 600;
-        else return window.innerHeight <= 600;
-      };
-      domUtils.onReady(() => {
-        domUtils.on(
-          document.body,
-          "touchstart",
-          "xg-progress",
-          (event, $click) => {
-            if (!checkEnable()) return;
-            if (!isMobile()) return;
-            const $xg_outer = $click.querySelector("xg-outer");
-            if ($xg_outer) $xg_outer.style.height = "6px";
-          },
-          {
-            capture: true,
-            overrideTarget: false,
-          }
-        );
-        domUtils.on(
-          document.body,
-          "touchend",
-          "xg-progress",
-          (event, $click) => {
-            if (!checkEnable()) return;
-            if (!isMobile()) return;
-            const $xg_outer = $click.querySelector("xg-outer");
-            if ($xg_outer) $xg_outer.style.height = "";
-          },
-          {
-            capture: true,
-            overrideTarget: false,
-          }
-        );
-      });
-      return result;
     },
   };
   var DouYinVideoPlayerBlockMouseHoverTip = {
@@ -10077,7 +9721,7 @@
             const enable = !Panel.getValue("dy-video-playbackrate");
             const rate = Panel.getValue("dy-video-playbackrate-select-value");
             if (enable) {
-              if (utils$1.isNull(rate)) {
+              if (utils.isNull(rate)) {
                 qmsg.default.error("请先选择固定倍速");
                 return;
               }
@@ -10121,7 +9765,9 @@
         DouYinVideoPlayerShortCut.init();
       });
       DouYinVideoPlayerBlockMouseHoverTip.init();
-      DouYinVideoMobileMode.init();
+      Panel.execMenuOnce("changeCommentToBottom", () => {
+        return this.changeCommentToBottom();
+      });
       Panel.execMenuOnce("fullScreen", (config) => {
         return this.fullScreen(config.value);
       });
@@ -10169,7 +9815,7 @@
       });
       Panel.execMenuOnce(["dy-video-playbackrate", "dy-video-playbackrate-select-value"], (option) => {
         const rate = option.value[1];
-        if (utils$1.isNull(rate)) return;
+        if (utils.isNull(rate)) return;
         return this.playbackrate(rate);
       });
       Panel.execMenuOnce("dy-video-allowSelectTitleText", () => {
@@ -10571,7 +10217,7 @@
           const $video = DouYinElementUtil.findUpward($playbackSetting, "video");
           if ($video) $video.playbackRate = Number(value);
           const updatePlayBackRatio =
-            utils$1.getReactInstance($playbackSetting).reactContainer?.memoizedState?.element?.props?.xgCase
+            utils.getReactInstance($playbackSetting).reactContainer?.memoizedState?.element?.props?.xgCase
               ?.updatePlayBackRatio;
           if (typeof updatePlayBackRatio === "function") {
             updatePlayBackRatio();
@@ -10634,7 +10280,7 @@
             </div>
             <div class="dy-link-item-size">
               <span>视频大小：</span>
-              <span>${downloadInfo.dataSize ? utils$1.formatByteToSize(downloadInfo.dataSize) : "未知大小"}</span>
+              <span>${downloadInfo.dataSize ? utils.formatByteToSize(downloadInfo.dataSize) : "未知大小"}</span>
             </div>
             <div class="dy-link-item-download-uri">
               <span>下载地址：</span>
@@ -10658,7 +10304,7 @@
             }
           </div>`;
           });
-          if (utils$1.isNotNull(showParseVideoInfoHTML))
+          if (utils.isNotNull(showParseVideoInfoHTML))
             showHTML += `<div class="dy-link-download-wrapper">${showParseVideoInfoHTML}</div>`;
         }
         if (data.musicDownloadInfo) {
@@ -10669,7 +10315,7 @@
             showParseMusicInfoHTML += `
           <div class="dy-link-item">
             ${
-              utils$1.isNotNull(downloadInfo.album)
+              utils.isNotNull(downloadInfo.album)
                 ? `
             <div class="dy-link-item-name">
               <span>专辑：</span><span>${downloadInfo.album}</span>
@@ -10711,7 +10357,7 @@
           </div>
           `;
           });
-          if (utils$1.isNotNull(showParseMusicInfoHTML))
+          if (utils.isNotNull(showParseMusicInfoHTML))
             showHTML += `<div class="dy-link-download-wrapper">${showParseMusicInfoHTML}</div>`;
         }
         if (data.pictureDownloadInfo) {
@@ -10749,7 +10395,7 @@
             </div>
           </div>`;
           });
-          if (utils$1.isNotNull(showParsePictureInfoHTML))
+          if (utils.isNotNull(showParsePictureInfoHTML))
             showHTML += `<div class="dy-link-download-wrapper">${showParsePictureInfoHTML}</div>`;
         }
         const $dialog = __pops__.alert({
@@ -11021,7 +10667,7 @@
           }
           return $btn;
         };
-        const lockFn = new utils$1.LockFunction(() => {
+        const lockFn = new utils.LockFunction(() => {
           if (DouYinRouter.isLive()) return;
           $$(
             `.basePlayerContainer xg-right-grid:not(:has(>:first-child[class*="${downloadButtonClassName}"]))`
@@ -11050,7 +10696,7 @@
             domUtils.prepend($playerControlsRight, $btn);
           });
         });
-        const observer = utils$1.mutationObserver(document, {
+        const observer = utils.mutationObserver(document, {
           config: {
             subtree: true,
             childList: true,
@@ -11072,16 +10718,16 @@
           qmsg.default.error("无法解析直播video的下载信息");
           return;
         }
-        const parentReactFilber = utils$1.getReactInstance($click?.parentElement)?.reactFiber;
+        const parentReactFilber = utils.getReactInstance($click?.parentElement)?.reactFiber;
         const $basePlayerContainer = $click.closest(".basePlayerContainer");
-        const basePlayerContainerReactFiber = utils$1.getReactInstance($basePlayerContainer)?.reactFiber;
+        const basePlayerContainerReactFiber = utils.getReactInstance($basePlayerContainer)?.reactFiber;
         if (!parentReactFilber && !basePlayerContainerReactFiber) {
           log.error($click, parentReactFilber, $basePlayerContainer, basePlayerContainerReactFiber);
           qmsg.default.error("获取rectFiber属性失败");
           return;
         }
         try {
-          const awemeInfo = utils$1.queryProperty(parentReactFilber || basePlayerContainerReactFiber, (target) => {
+          const awemeInfo = utils.queryProperty(parentReactFilber || basePlayerContainerReactFiber, (target) => {
             if (typeof target.memoizedProps === "object" && target.memoizedProps != null) {
               if (typeof target.memoizedProps.awemeInfo === "object" && target.memoizedProps.awemeInfo != null)
                 return {
@@ -11134,7 +10780,7 @@
               return it;
             })
           );
-          if (typeof transformAwemeInfo.musicUrl === "string" && utils$1.isNotNull(transformAwemeInfo.musicUrl))
+          if (typeof transformAwemeInfo.musicUrl === "string" && utils.isNotNull(transformAwemeInfo.musicUrl))
             musicDownloadUrlList.push({
               url: transformAwemeInfo.musicUrl,
               author: transformAwemeInfo.musicAuthor,
@@ -11158,7 +10804,7 @@
             qmsg.default.error("未解析出有效的资源信息");
             return;
           }
-          const downloadTime = utils$1.formatTime(void 0, "yyyy-MM-dd_HH:mm:ss");
+          const downloadTime = utils.formatTime(void 0, "yyyy-MM-dd_HH:mm:ss");
           const videoOrPictureTransformOption = {
             downloadTime,
             uid: transformAwemeInfo.uid,
@@ -11236,7 +10882,7 @@
           (event, selectorTarget) => {
             domUtils.preventEvent(event);
             const $click = selectorTarget;
-            const rectFiber = utils$1.getReactInstance($click.parentElement)?.reactFiber;
+            const rectFiber = utils.getReactInstance($click.parentElement)?.reactFiber;
             if (!rectFiber) {
               qmsg.default.error("获取rectFiber属性失败");
               return;
@@ -11259,7 +10905,7 @@
               shareUrl = shareUrlInst.toString();
               log.info(`去除search参数后的链接：` + shareUrl);
             } catch {}
-            utils$1.copy(shareUrl).then((copyFlag) => {
+            utils.copy(shareUrl).then((copyFlag) => {
               let toast = rectFiber?.return?.return?.memoizedProps?.toast;
               if (copyFlag) {
                 toast = typeof toast === "function" ? toast : qmsg.default.success;
@@ -11354,9 +11000,9 @@
         const eleText = domUtils.text($ele);
         if (eleText.includes("长时间无操作") && eleText.includes("暂停播放")) {
           qmsg.default.info(`出现【长时间无操作，已暂停播放】弹窗`);
-          const $rect = utils$1.getReactInstance($ele);
+          const $rect = utils.getReactInstance($ele);
           if (typeof $rect.reactProps === "object" && $rect.reactProps != null) {
-            const closeDialogFn = utils$1.queryProperty($rect.reactProps, (obj) => {
+            const closeDialogFn = utils.queryProperty($rect.reactProps, (obj) => {
               if (typeof obj?.["props"]?.["onClose"] === "function")
                 return {
                   isFind: true,
@@ -11378,7 +11024,7 @@
         }
       };
       const waitToRemovePauseDialog = Panel.getDynamicValue("dy-video-waitToRemovePauseDialog");
-      const lockFn = new utils$1.LockFunction(() => {
+      const lockFn = new utils.LockFunction(() => {
         if (!waitToRemovePauseDialog.value) return;
         [
           ...Array.from($$(`.basePlayerContainer xg-bar.xg-right-bar + div`)),
@@ -11387,7 +11033,7 @@
           checkDialogToClose($elementTiming);
         });
       });
-      const observer = utils$1.mutationObserver(document, {
+      const observer = utils.mutationObserver(document, {
         config: {
           subtree: true,
           childList: true,
@@ -11434,11 +11080,11 @@
     },
     playbackrate(rate) {
       log.info(`自定义播放倍速：${rate}`);
-      const lockFn = new utils$1.LockFunction(() => {
+      const lockFn = new utils.LockFunction(() => {
         if (DouYinRouter.isLive()) return;
         this.chooseVideoRate(rate);
       });
-      const observer = utils$1.mutationObserver(document, {
+      const observer = utils.mutationObserver(document, {
         config: {
           subtree: true,
           childList: true,
@@ -11577,13 +11223,13 @@
         capture: true,
         overrideTarget: false,
       });
-      const lockFn = new utils$1.LockFunction(() => {
+      const lockFn = new utils.LockFunction(() => {
         if (DouYinRouter.isLive()) return;
         $$('[data-e2e="comment-item"]:not([data-dy-time-processed])').forEach(($commentItem) => {
           processCommentElement($commentItem);
         });
       });
-      const observer = utils$1.mutationObserver(document, {
+      const observer = utils.mutationObserver(document, {
         config: {
           subtree: true,
           childList: true,
@@ -11613,11 +11259,11 @@
     },
     showCompleteLikeCommentCollectShareCount() {
       log.info(`显示点赞、评论、收藏、分享的具体数量`);
-      const lockFn = new utils$1.LockFunction(() => {
+      const lockFn = new utils.LockFunction(() => {
         [...$$(".basePlayerContainer:not([data-show-full-count])")].forEach(($basePlayerContainer) => {
           $basePlayerContainer.setAttribute("data-show-full-count", "true");
           if (!$basePlayerContainer) return;
-          const basePlayerContainerReactFiber = utils$1.getReactInstance($basePlayerContainer)?.reactFiber;
+          const basePlayerContainerReactFiber = utils.getReactInstance($basePlayerContainer)?.reactFiber;
           if (!basePlayerContainerReactFiber) {
             log.error("获取rectFiber属性失败", {
               $basePlayerContainer,
@@ -11625,7 +11271,7 @@
             });
             return;
           }
-          const awemeInfo = utils$1.queryProperty(basePlayerContainerReactFiber, (target) => {
+          const awemeInfo = utils.queryProperty(basePlayerContainerReactFiber, (target) => {
             if (typeof target.memoizedProps === "object" && target.memoizedProps != null) {
               if (typeof target.memoizedProps.awemeInfo === "object" && target.memoizedProps.awemeInfo != null)
                 return {
@@ -11699,7 +11345,7 @@
           if ($share) domUtils.text($share, transformAwemeInfo.shareCount);
         });
       });
-      const observer = utils$1.mutationObserver(document, {
+      const observer = utils.mutationObserver(document, {
         config: {
           subtree: true,
           childList: true,
@@ -11957,7 +11603,7 @@
                   log.error(`【屏蔽】送礼信息-未找到送礼信息的Checkbox按钮`);
                   return;
                 }
-                const rect = utils$1.getReactInstance($next);
+                const rect = utils.getReactInstance($next);
                 const onClick = rect?.reactFiber?.child?.child?.memoizedProps?.onClick;
                 const checked = rect?.reactFiber?.child?.memoizedProps?.checked;
                 if (typeof checked === "boolean" && checked && typeof onClick === "function") {
@@ -12003,7 +11649,7 @@
                   log.error(`【屏蔽】福袋口令-未找到福袋口令的Checkbox按钮`);
                   return;
                 }
-                const rect = utils$1.getReactInstance($next);
+                const rect = utils.getReactInstance($next);
                 const onClick = rect?.reactFiber?.child?.child?.memoizedProps?.onClick;
                 const checked = rect?.reactFiber?.child?.memoizedProps?.checked;
                 if (typeof checked === "boolean" && checked && typeof onClick === "function") {
@@ -12229,7 +11875,7 @@
       });
     },
     parseElementPlayerIns($ele) {
-      const react = utils$1.getReactInstance($ele);
+      const react = utils.getReactInstance($ele);
       return react?.reactFiber?.return?.memoizedProps?.playerInstance || Reflect.get(react, "_player")?.proxy;
     },
     showParseDialog() {
@@ -12521,10 +12167,10 @@
         function (event, clickNode) {
           domUtils.preventEvent(event);
           try {
-            const reactInst = utils$1.getReactInstance(clickNode);
+            const reactInst = utils.getReactInstance(clickNode);
             const $QualitySwitchNewPlugin = clickNode.closest(".QualitySwitchNewPlugin");
             const parent = clickNode.closest(".QualitySwitchNewPlugin > div") || clickNode.closest("div[data-index]");
-            const parentReactInst = utils$1.getReactInstance(parent);
+            const parentReactInst = utils.getReactInstance(parent);
             let qualityHandler = {
               getCurrentQuality() {
                 return reactInst?.reactFiber?.["key"];
@@ -12546,7 +12192,7 @@
               },
             };
             if ($QualitySwitchNewPlugin) {
-              const current = utils$1.getReactInstance($QualitySwitchNewPlugin)?.reactFiber?.child?.ref?.current;
+              const current = utils.getReactInstance($QualitySwitchNewPlugin)?.reactFiber?.child?.ref?.current;
               if (
                 typeof current === "object" &&
                 current != null &&
@@ -12578,10 +12224,10 @@
         if (eleText.includes("长时间无操作") && eleText.includes("暂停播放")) {
           qmsg.default.info(`检测${from}：出现【长时间无操作，已暂停播放】弹窗`);
           let closeDialogFn = null;
-          const $rect = utils$1.getReactInstance($el);
+          const $rect = utils.getReactInstance($el);
           if (typeof $rect.reactContainer === "object" && $rect.reactContainer)
             closeDialogFn =
-              utils$1.queryProperty($rect.reactContainer, (obj) => {
+              utils.queryProperty($rect.reactContainer, (obj) => {
                 if (typeof obj["onClose"] === "function")
                   return {
                     isFind: true,
@@ -12600,7 +12246,7 @@
               }) || $rect?.reactContainer?.memoizedState?.element?.props?.children?.props?.onClose;
           if (typeof closeDialogFn !== "function") {
             if (typeof $rect.reactFiber === "object" && $rect.reactFiber && ["3"].includes(from.toString()))
-              closeDialogFn = utils$1.queryProperty($rect.reactFiber, (obj) => {
+              closeDialogFn = utils.queryProperty($rect.reactFiber, (obj) => {
                 if (typeof obj["onClose"] === "function")
                   return {
                     isFind: true,
@@ -12625,7 +12271,7 @@
         }
       };
       const waitToRemovePauseDialog = Panel.getDynamicValue("live-waitToRemovePauseDialog");
-      const lockFn = new utils$1.LockFunction(() => {
+      const lockFn = new utils.LockFunction(() => {
         if (!waitToRemovePauseDialog.value) return;
         $$("body > div[elementtiming='element-timing']").forEach(($elementTiming) => {
           checkDialogToClose($elementTiming, "1");
@@ -12637,7 +12283,7 @@
           checkDialogToClose($el, "3");
         });
       });
-      const observer = utils$1.mutationObserver(document.body || document.documentElement, {
+      const observer = utils.mutationObserver(document.body || document.documentElement, {
         config: {
           subtree: true,
           childList: true,
@@ -12836,13 +12482,13 @@
         log.error("未找到直播间容器");
         return;
       }
-      const react = utils$1.getReactInstance($audience)?.reactFiber;
+      const react = utils.getReactInstance($audience)?.reactFiber;
       if (!react) {
         log.error("未找到react实例");
         return;
       }
-      const lockFn = new utils$1.LockFunction(async () => {
-        const display_value = utils$1.queryProperty(react, (target) => {
+      const lockFn = new utils.LockFunction(async () => {
+        const display_value = utils.queryProperty(react, (target) => {
           const __display_value__ =
             target?.memoizedProps?.value?.store?.roomStore?.roomInfo?.room?.room_view_stats?.display_value;
           if (typeof __display_value__ === "number")
@@ -12859,10 +12505,10 @@
         if (typeof display_value === "number") {
           domUtils.text($audience, display_value);
           log.info(`更新人数：${display_value}`);
-          await utils$1.sleep(500);
+          await utils.sleep(500);
         }
       });
-      const observer = utils$1.mutationObserver(document.body, {
+      const observer = utils.mutationObserver(document.body, {
         config: {
           subtree: true,
           childList: true,
@@ -13016,7 +12662,7 @@
           $currentRelated: $relatedList[currentRelatedPlayIndex],
         };
       };
-      const lockFn = new utils$1.LockFunction(() => {
+      const lockFn = new utils.LockFunction(() => {
         if (!DouYinRouter.isRecommend()) return;
         const $activeVideo = queryActiveVideo();
         if (!$activeVideo) return;
@@ -13037,7 +12683,7 @@
                 $recommend
               );
               if ($collectionNextEpisode) {
-                const key = utils$1.getReactInstance($collectionNextEpisode)?.reactFiber?.return?.key;
+                const key = utils.getReactInstance($collectionNextEpisode)?.reactFiber?.return?.key;
                 if (
                   key === "series" ||
                   key === "mix" ||
@@ -13048,7 +12694,7 @@
                     $collectionNextEpisode.click();
                     await domUtils.waitNode("#slideMode", 3e3);
                     log.success(`合集容器加载完成`);
-                    await utils$1.sleep(1500);
+                    await utils.sleep(1500);
                   }
                 }
               }
@@ -13063,7 +12709,7 @@
                     if ($exit) {
                       $exit.click();
                       log.info(`点击退出合集按钮`);
-                      await utils$1.sleep(1500);
+                      await utils.sleep(1500);
                     } else log.error(`退出合集失败，未找到退出合集按钮`);
                   } else log.error(`切换视频超时，切换失败`);
                   return true;
@@ -13088,7 +12734,7 @@
           { capture: true }
         );
       });
-      const observer = utils$1.mutationObserver(document, {
+      const observer = utils.mutationObserver(document, {
         config: {
           subtree: true,
           childList: true,
@@ -13160,14 +12806,14 @@
     },
     shieldReleatedSearches() {
       log.info("【屏蔽】相关搜索");
-      const lockFn = new utils$1.LockFunction(() => {
+      const lockFn = new utils.LockFunction(() => {
         if (!DouYinRouter.isSearch()) return;
         $$('[id^="waterfall_item"]:has(.search-result-card p)').forEach(($el) => {
           const $p = $el.querySelector("p");
           if (domUtils.text($p).includes("相关搜索")) domUtils.remove($el);
         });
       });
-      const observer = utils$1.mutationObserver(document, {
+      const observer = utils.mutationObserver(document, {
         config: {
           subtree: true,
           childList: true,
@@ -13245,7 +12891,7 @@
     init() {
       DouYinSearchBlock.init();
       Panel.execMenu("dy-search-setSearchResultType", (option) => {
-        if (utils$1.isNull(option.value)) return;
+        if (utils.isNull(option.value)) return;
         if (DouYinRouterChangeData.beforeURL == null || !DouYinRouter.isSearch(DouYinRouterChangeData.beforeURL))
           this.setSearchResultType(option.value);
       });
@@ -13568,6 +13214,425 @@
       DouYinUserBlockWork.init();
     },
   };
+  var music_default =
+    '/* 为标题区域预留右侧空间，避免与新增下载按钮及原生菜单图标重叠 */\r\n.collect-music-player > div:nth-child(2) > div:first-child {\r\n  padding-right: 30px;\r\n  box-sizing: border-box;\r\n}\r\n\r\n.gm-user-music-download-btn {\r\n  position: absolute;\r\n  top: 12px;\r\n  right: 42px;\r\n  width: 24px;\r\n  height: 24px;\r\n  display: flex;\r\n  align-items: center;\r\n  justify-content: center;\r\n  cursor: pointer;\r\n  z-index: 2;\r\n  color: var(--color-text-t3, rgba(22, 24, 35, 0.6));\r\n  transition: color 0.15s ease;\r\n}\r\n\r\n.gm-user-music-download-btn:hover {\r\n  color: var(--color-text-t0, #000);\r\n}\r\n\r\n.gm-user-music-download-btn[data-loading="true"] {\r\n  opacity: 0.6;\r\n  pointer-events: none;\r\n}\r\n\r\n.gm-user-music-download-btn svg {\r\n  width: 18px;\r\n  height: 18px;\r\n  display: block;\r\n}\r\n';
+  var DEFAULT_MUSIC_FILENAME_TEMPLATE = "{author}-{title}-{duration}-{downloadTime}";
+  var CONTENT_TYPE_EXT_MAP = {
+    "audio/mp4": "m4a",
+    "audio/x-m4a": "m4a",
+    "video/mp4": "m4a",
+    "audio/mpeg": "mp3",
+    "audio/mp3": "mp3",
+    "audio/aac": "aac",
+    "audio/ogg": "ogg",
+    "audio/wav": "wav",
+    "audio/x-wav": "wav",
+    "audio/flac": "flac",
+  };
+  var escapeHtml = (value) => {
+    return value
+      .replaceAll("&", "&amp;")
+      .replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;")
+      .replaceAll('"', "&quot;")
+      .replaceAll("'", "&#39;");
+  };
+  var DouYinUserMusic = {
+    $data: { formatCache: new Map() },
+    init() {
+      log.info("初始化用户收藏音乐下载功能");
+      const $style = addStyle(music_default);
+      const lockFn = new utils.LockFunction(() => {
+        if (!DouYinRouter.isUser()) return;
+        $$(".collect-music-player:not(:has(> .gm-user-music-download-btn))").forEach(($card) => {
+          const $btn = this.createDownloadButton($card);
+          $card.appendChild($btn);
+        });
+      });
+      const observer = utils.mutationObserver(document, {
+        config: {
+          subtree: true,
+          childList: true,
+        },
+        immediate: true,
+        callback: () => {
+          lockFn.run();
+        },
+      });
+      return [
+        $style,
+        () => {
+          observer.disconnect();
+          domUtils.remove(".gm-user-music-download-btn");
+        },
+      ];
+    },
+    createDownloadButton($card) {
+      const $btn = domUtils.createElement("div", {
+        className: "gm-user-music-download-btn",
+        title: "左键直接下载音频，右键查看解析详情",
+        innerHTML: `
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="1em" height="1em" aria-hidden="true">
+          <path fill="currentColor" d="M28,22v6H4v-6H2v8h28V22H28z M17,19.33L17,5h-2v14.33L11.59,15.91l-1.41,1.41l6,6 l6-6l-1.41-1.41L17,19.33z"/>
+        </svg>
+      `,
+      });
+      domUtils.on($btn, "click", (event) => {
+        domUtils.preventEvent(event);
+        this.handleDownload($card, $btn, false);
+      });
+      domUtils.on($btn, "contextmenu", (event) => {
+        domUtils.preventEvent(event);
+        this.handleDownload($card, $btn, true);
+      });
+      return $btn;
+    },
+    getMusicInfo($card) {
+      const reactFiber = utils.getReactInstance($card)?.reactFiber;
+      if (!reactFiber) return null;
+      let depth = 0;
+      const maxDepth = 15;
+      return (
+        utils.queryProperty(reactFiber, (target) => {
+          const props = target?.memoizedProps;
+          if (props && typeof props === "object") {
+            const candidate = props.musicInfo || props.itemInfo;
+            if (
+              candidate &&
+              typeof candidate === "object" &&
+              (candidate.playUrl != null || candidate.mid != null || candidate.title != null)
+            )
+              return {
+                isFind: true,
+                data: candidate,
+              };
+          }
+          depth += 1;
+          if (depth < maxDepth && typeof target?.return === "object" && target.return != null)
+            return {
+              isFind: false,
+              data: target.return,
+            };
+          return {
+            isFind: false,
+            data: null,
+          };
+        }) || null
+      );
+    },
+    parseMusicDownloadInfo(musicInfo) {
+      const playUrl = musicInfo.playUrl;
+      const rawUrlList = [];
+      if (Array.isArray(playUrl?.urlList)) rawUrlList.push(...playUrl.urlList);
+      if (Array.isArray(playUrl?.url_list)) rawUrlList.push(...playUrl.url_list);
+      if (typeof playUrl?.uri === "string" && /^(https?:)?\/\//i.test(playUrl.uri.trim())) rawUrlList.push(playUrl.uri);
+      const normalizedSet = new Set();
+      for (const rawUrl of rawUrlList) {
+        if (typeof rawUrl !== "string") continue;
+        let url = rawUrl.trim();
+        if (!url) continue;
+        if (url.startsWith("//")) url = `https:${url}`;
+        if (/^https?:\/\//i.test(url)) normalizedSet.add(url);
+      }
+      const urlList = Array.from(normalizedSet);
+      return {
+        id: String(musicInfo.idStr || musicInfo.mid || musicInfo.id || ""),
+        author: musicInfo.author || musicInfo.ownerNickname || "未知作者",
+        title: musicInfo.title || musicInfo.musicName || "未知音乐",
+        album: musicInfo.album || "",
+        duration: typeof musicInfo.duration === "number" && !Number.isNaN(musicInfo.duration) ? musicInfo.duration : 0,
+        url: urlList[0] || "",
+        backUrl: urlList.slice(1),
+        urlList,
+      };
+    },
+    async resolveAudioFormat(url, cacheKey) {
+      try {
+        const extMatch = new URL(url).pathname.match(/\.(mp3|m4a|aac|wav|flac|ogg|opus)$/i);
+        if (extMatch) return extMatch[1].toLowerCase();
+      } catch {}
+      const key = cacheKey || url;
+      const cachedFormat = this.$data.formatCache.get(key);
+      if (cachedFormat) return cachedFormat;
+      let format = "mp3";
+      try {
+        const response = await httpx.head(url, {
+          fetch: true,
+          allowInterceptConfig: false,
+          timeout: 5e3,
+        });
+        if (response.status) {
+          let contentType = response.data.responseFetchHeaders?.get("content-type") || "";
+          if (!contentType && typeof response.data.responseHeaders === "string") {
+            const headerMatch = response.data.responseHeaders.match(/^content-type:\s*([^\r\n;]+)/im);
+            if (headerMatch) contentType = headerMatch[1];
+          }
+          const normalizedMime = contentType.split(";")[0].trim().toLowerCase();
+          if (normalizedMime && CONTENT_TYPE_EXT_MAP[normalizedMime]) format = CONTENT_TYPE_EXT_MAP[normalizedMime];
+        }
+      } catch (error) {
+        log.error("探测音频格式失败，回退默认格式 mp3", error);
+      }
+      this.$data.formatCache.set(key, format);
+      return format;
+    },
+    buildFileName(info, format) {
+      const configuredTemplate = Panel.getValue("dy-video-parseVideoMusic-downloadFileName");
+      let fileNameTemplate =
+        typeof configuredTemplate === "string" && utils.isNotNull(configuredTemplate)
+          ? configuredTemplate
+          : DEFAULT_MUSIC_FILENAME_TEMPLATE;
+      const replaceMap = {
+        album: info.album,
+        author: info.author,
+        title: info.title,
+        duration: info.duration,
+        downloadTime: utils.formatTime(void 0, "yyyy-MM-dd_HH:mm:ss"),
+      };
+      for (const key in replaceMap) {
+        if (!Reflect.has(replaceMap, key)) continue;
+        const value = replaceMap[key];
+        if (value == null) continue;
+        fileNameTemplate = fileNameTemplate.replace(`{${key}}`, value.toString());
+      }
+      fileNameTemplate = fileNameTemplate.replaceAll(
+        /[:?"*<>|~/\\\u{1}-\u{1f}\u{7f}\u{80}-\u{9f}\p{Cf}\p{Cn}]|^[.\u{0}\p{Zl}\p{Zp}\p{Zs}]|[.\u{0}\p{Zl}\p{Zp}\p{Zs}]$|^(CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])(?=\.|$)/giu,
+        "_"
+      );
+      if (!fileNameTemplate.trim()) fileNameTemplate = `music_${info.id || Date.now()}`;
+      return `${fileNameTemplate}.${format}`;
+    },
+    downloadByUrlList(urlList, fileName) {
+      if (!urlList.length) {
+        qmsg.default.error("未找到可用的音频下载地址");
+        return;
+      }
+      let targetFileName = fileName;
+      if (Panel.getValue("dy-video-popupDownloadRenameFileName")) {
+        const renameFileName = globalThis.prompt("请确认下载的文件名", targetFileName);
+        if (typeof renameFileName === "string") {
+          log.info(`重命名下载的文件名：${targetFileName} -> ${renameFileName}`);
+          targetFileName = renameFileName;
+        } else {
+          log.info("取消下载");
+          return;
+        }
+      }
+      if (
+        !(() => {
+          try {
+            return typeof _GM_download === "function";
+          } catch (error) {
+            log.error(error);
+            return false;
+          }
+        })()
+      ) {
+        log.error("当前脚本环境不支持API 【GM_download】");
+        window.open(urlList[0], "_blank");
+        return;
+      }
+      let abortDownload = null;
+      let isSuccessDownload = false;
+      let isManualAbort = false;
+      let isDownloadEnd = false;
+      const downloadingQmsg = qmsg.default.loading("下载中...", {
+        showClose: true,
+        onClose() {
+          if (!isSuccessDownload) {
+            isManualAbort = true;
+            if (typeof abortDownload === "function") abortDownload();
+          }
+        },
+      });
+      const startDownloadAt = (index) => {
+        const url = urlList[index];
+        isDownloadEnd = false;
+        const result = _GM_download({
+          url,
+          name: targetFileName,
+          headers: { Referer: window.location.href },
+          onload() {
+            isSuccessDownload = true;
+            downloadingQmsg.close();
+            qmsg.default.success(`下载 ${targetFileName} 已完成`);
+          },
+          onprogress(details) {
+            if (typeof details === "object" && "loaded" in details && "total" in details && !isDownloadEnd) {
+              if (details.total > 0) {
+                const formatProgressNum = ((details.loaded / details.total) * 100).toFixed(2);
+                downloadingQmsg.setText(`下载中...${formatProgressNum}%`);
+                if (details.loaded === details.total) isDownloadEnd = true;
+              }
+            }
+          },
+          onerror(error) {
+            if (!isManualAbort && index + 1 < urlList.length) {
+              log.warn(`下载地址失败，尝试备用地址 (${index + 2}/${urlList.length})`, error);
+              downloadingQmsg.setText(`尝试备用地址 (${index + 2}/${urlList.length})...`);
+              startDownloadAt(index + 1);
+              return;
+            }
+            downloadingQmsg.close();
+            log.error("下载失败error👉", error);
+            if (typeof error === "object" && error != null && "error" in error && error["error"])
+              qmsg.default.error(`下载 ${targetFileName} 失败或已取消 原因：${error["error"]}`, { timeout: 6e3 });
+            else qmsg.default.error(`下载 ${targetFileName} 失败或已取消`);
+          },
+          ontimeout() {
+            if (!isManualAbort && index + 1 < urlList.length) {
+              log.warn(`下载超时，尝试备用地址 (${index + 2}/${urlList.length})`);
+              downloadingQmsg.setText(`下载超时，尝试备用地址 (${index + 2}/${urlList.length})...`);
+              startDownloadAt(index + 1);
+              return;
+            }
+            downloadingQmsg.close();
+            qmsg.default.error(`下载 ${targetFileName} 请求超时`);
+          },
+        });
+        if (typeof result === "object" && result != null && "abort" in result) abortDownload = result.abort;
+      };
+      startDownloadAt(0);
+    },
+    showParseDialog(info, fileName, format) {
+      const safeFileName = escapeHtml(fileName);
+      const safeAuthor = escapeHtml(info.author);
+      const safeTitle = escapeHtml(info.title);
+      const safeAlbum = escapeHtml(info.album);
+      const safeFormat = escapeHtml(format.toUpperCase());
+      const safeUrl = escapeHtml(info.url);
+      const safeDuration = escapeHtml(info.duration ? DouYinUtils.parseDuration(info.duration) : "未知时长");
+      const showHTML = `
+      <div class="dy-link-download-wrapper">
+        <div class="dy-link-item">
+          ${
+            utils.isNotNull(info.album)
+              ? `
+          <div class="dy-link-item-name">
+            <span>专辑：</span><span>${safeAlbum}</span>
+          </div>`
+              : ""
+          }
+          <div class="dy-link-item-name">
+            <span>音乐人：</span>
+            <span>${safeAuthor}</span>
+          </div>
+          <div class="dy-link-item-title">
+            <span>音乐名称：</span>
+            <span>${safeTitle}</span>
+          </div>
+          <div class="dy-link-item-title">
+            <span>播放时长：</span>
+            <span>${safeDuration}</span>
+          </div>
+          <div class="dy-link-item-title">
+            <span>音频格式：</span>
+            <span>${safeFormat}</span>
+          </div>
+          <div class="dy-link-item-download-uri">
+            <span>下载地址：</span>
+            <a href="${safeUrl}" data-format="${escapeHtml(format)}" data-file-name="${safeFileName}" download="${safeFileName}">${safeUrl}</a>
+          </div>
+          ${
+            info.backUrl.length
+              ? `
+          <div class="dy-link-item-back-uri">
+            <span>备用地址：</span>
+            ${info.backUrl
+              .map((url, index) => {
+                return `<a href="${escapeHtml(url)}" data-format="${escapeHtml(format)}" data-file-name="${safeFileName}" download="${safeFileName}">地址${index + 1}</a>`;
+              })
+              .join("，")}
+          </div>`
+              : ""
+          }
+        </div>
+      </div>
+    `;
+      const $dialog = __pops__.alert({
+        title: {
+          text: "音乐解析（收藏列表）",
+          position: "center",
+        },
+        content: {
+          text: showHTML,
+          html: true,
+        },
+        mask: {
+          enable: true,
+          clickEvent: { toClose: true },
+        },
+        btn: { ok: { enable: false } },
+        width: window.innerWidth > 550 ? "550px" : "88vw",
+        height: window.innerHeight > 420 ? "380px" : "70vh",
+        drag: true,
+        dragLimit: true,
+        only: true,
+        style: `
+        .dy-link-download-wrapper{
+          border: 1px solid #000000;
+          border-radius: 5px;
+          margin: 10px;
+        }
+        .dy-link-item > div{
+          display: flex;
+        }
+        .dy-link-item > div > span:first-child{
+          white-space: nowrap;
+        }
+        .dy-link-item,
+        .dy-link-download-wrapper a{
+          white-space: nowrap;
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+        .dy-link-download-wrapper > div{
+          margin: 10px;
+        }
+      `,
+      });
+      domUtils.on(
+        $dialog.$pops,
+        "click",
+        "a",
+        (evt, $click) => {
+          domUtils.preventEvent(evt);
+          const url = $click.getAttribute("href");
+          const downloadFileName = $click.getAttribute("data-file-name") || fileName;
+          if (!url) return;
+          this.downloadByUrlList([url], downloadFileName);
+        },
+        {
+          capture: true,
+          overrideTarget: false,
+        }
+      );
+    },
+    async handleDownload($card, $btn, openDialog) {
+      const musicInfo = this.getMusicInfo($card);
+      if (!musicInfo) {
+        log.error("获取音乐卡片 React musicInfo 失败", $card);
+        qmsg.default.error("获取音乐信息失败");
+        return;
+      }
+      const downloadInfo = this.parseMusicDownloadInfo(musicInfo);
+      if (!downloadInfo.urlList.length) {
+        log.error("音乐卡片未包含有效的 playUrl", musicInfo);
+        qmsg.default.error("未获取到音频下载地址");
+        return;
+      }
+      $btn.setAttribute("data-loading", "true");
+      let format = "mp3";
+      try {
+        format = await this.resolveAudioFormat(downloadInfo.url, downloadInfo.id || downloadInfo.url);
+      } finally {
+        $btn.removeAttribute("data-loading");
+      }
+      const fileName = this.buildFileName(downloadInfo, format);
+      if (openDialog) this.showParseDialog(downloadInfo, fileName, format);
+      else this.downloadByUrlList(downloadInfo.urlList, fileName);
+    },
+  };
   var DouYinUser = {
     init() {
       addStyle(block_default$6);
@@ -13575,6 +13640,9 @@
       domUtils.onReady(() => {
         Panel.execMenu("dy-user-addShowUserUID", () => {
           return this.addShowUserUID();
+        });
+        Panel.execMenuOnce("dy-user-music-download", () => {
+          return DouYinUserMusic.init();
         });
       });
     },
@@ -13603,7 +13671,7 @@
           );
           domUtils.on($userUID, "click", (event) => {
             domUtils.preventEvent(event);
-            utils$1.copy(uid);
+            utils.copy(uid);
             qmsg.default.success("复制成功");
           });
           $target.appendChild($userUID);
@@ -13673,9 +13741,9 @@
       const latestRunTime = Panel.getValue(execTimeKey);
       if (
         latestRunTime &&
-        utils$1.formatTime(latestRunTime, "yyyy-MM-dd") === utils$1.formatTime(Date.now(), "yyyy-MM-dd")
+        utils.formatTime(latestRunTime, "yyyy-MM-dd") === utils.formatTime(Date.now(), "yyyy-MM-dd")
       ) {
-        log.info("自动续火花：今天已经运行过了。执行时间：" + utils$1.formatTime(latestRunTime));
+        log.info("自动续火花：今天已经运行过了。执行时间：" + utils.formatTime(latestRunTime));
         return;
       }
       if (!DouYinRouter.isChat()) {
@@ -13716,7 +13784,7 @@
         log.info(`自动续火花`);
         const chatUserList = [];
         $$('[data-e2e="conversation-item"]').forEach(($item) => {
-          const reactFiber = utils$1.getReactInstance($item).reactFiber;
+          const reactFiber = utils.getReactInstance($item).reactFiber;
           if (!reactFiber) return;
           const conversation = reactFiber?.return?.memoizedProps?.conversation;
           if (!conversation) return;
@@ -13731,7 +13799,7 @@
               uid,
               userId,
               latestChatTime,
-              latestChatTimeStr: utils$1.formatTime(latestChatTime),
+              latestChatTimeStr: utils.formatTime(latestChatTime),
             },
           });
         });
@@ -13760,12 +13828,12 @@
         `)
             );
             log.error(`消息列表中未找到用户id为${runUserItem}的用户`);
-            await utils$1.sleep(3e3);
+            await utils.sleep(3e3);
             continue;
           }
           if (
-            utils$1.formatTime(userItem.userInfo.latestChatTime, "yyyy-MM-dd") ===
-            utils$1.formatTime(new Date(), "yyyy-MM-dd")
+            utils.formatTime(userItem.userInfo.latestChatTime, "yyyy-MM-dd") ===
+            utils.formatTime(new Date(), "yyyy-MM-dd")
           ) {
             successCount++;
             $loading.setHTML(
@@ -13778,7 +13846,7 @@
           </div>
         `)
             );
-            await utils$1.sleep(3e3);
+            await utils.sleep(3e3);
             continue;
           }
           $loading.setHTML(
@@ -13798,7 +13866,7 @@
             $loading.close();
             return;
           }
-          await utils$1.sleep(3e3);
+          await utils.sleep(3e3);
           $loading.setHTML(
             getFireTip(`
           <div style="text-align: left;">
@@ -13816,7 +13884,7 @@
             $loading.close();
             return;
           }
-          const editor = utils$1.getReactInstance($editor).reactFiber?.return?.memoizedProps?.editor;
+          const editor = utils.getReactInstance($editor).reactFiber?.return?.memoizedProps?.editor;
           if (!editor) {
             qmsg.default.error("获取editor实例失败");
             $loading.close();
@@ -13834,7 +13902,7 @@
             $loading.close();
             return;
           }
-          await utils$1.sleep(1e3);
+          await utils.sleep(1e3);
           DouYinUtils.simulateClick($sendBtn);
           successCount++;
           $loading.setHTML(
@@ -13848,7 +13916,7 @@
           </div>
         `)
           );
-          await utils$1.sleep(3e3);
+          await utils.sleep(3e3);
         }
         qmsg.default.info("续火花执行完毕");
         $loading.setHTML(
@@ -13860,7 +13928,7 @@
           </div>
         `)
         );
-        await utils$1.sleep(5e3);
+        await utils.sleep(5e3);
         $loading.close();
       }
     },
@@ -14128,7 +14196,7 @@
           ".user-playlet-list .playlet-item",
           (event, $click) => {
             domUtils.preventEvent(event);
-            const reactFiber = utils$1.getReactInstance($click)?.reactFiber;
+            const reactFiber = utils.getReactInstance($click)?.reactFiber;
             if (reactFiber?.key == null) {
               qmsg.default.error("获取视频合集key失败");
               return;
@@ -14159,7 +14227,7 @@
           ".post-list-container .user-post-cover",
           (event, $click) => {
             domUtils.preventEvent(event);
-            const reactFiber = utils$1.getReactInstance($click)?.reactFiber;
+            const reactFiber = utils.getReactInstance($click)?.reactFiber;
             if (reactFiber?.return?.memoizedProps?.productionUrl) {
               const url = reactFiber?.return?.memoizedProps?.productionUrl;
               window.open(url, "_blank");
@@ -14247,7 +14315,7 @@
           "#masonry .card",
           (event, $click) => {
             domUtils.preventEvent(event);
-            const rectFiber = utils$1.getReactInstance($click).reactFiber;
+            const rectFiber = utils.getReactInstance($click).reactFiber;
             if (!rectFiber) {
               log.error("获取reactFiber失败");
               qmsg.default.error("获取reactFiber失败");
@@ -14268,7 +14336,7 @@
       log.info("覆盖用户点击事件");
       const callback = (event, $click) => {
         domUtils.preventEvent(event);
-        const rectFiber = utils$1.getReactInstance($click).reactFiber;
+        const rectFiber = utils.getReactInstance($click).reactFiber;
         if (!rectFiber) {
           log.error("获取reactFiber失败");
           qmsg.default.error("获取reactFiber失败");
@@ -14284,7 +14352,7 @@
       log.info("覆盖话题点击事件");
       const callback = (event, $click) => {
         domUtils.preventEvent(event);
-        const rectFiber = utils$1.getReactInstance($click).reactFiber;
+        const rectFiber = utils.getReactInstance($click).reactFiber;
         if (!rectFiber) {
           qmsg.default.error("获取reactFiber失败");
           return;
@@ -14310,7 +14378,7 @@
           ".message-con__footer",
           (event, $click) => {
             domUtils.preventEvent(event);
-            const rectFiber = utils$1.getReactInstance($click).reactFiber;
+            const rectFiber = utils.getReactInstance($click).reactFiber;
             if (!rectFiber) {
               log.error("获取reactFiber失败");
               qmsg.default.error("获取reactFiber失败");
@@ -14332,7 +14400,7 @@
         ".container .related-list-con .related-note-item",
         (event, $click) => {
           domUtils.preventEvent(event);
-          const rectFiber = utils$1.getReactInstance($click).reactFiber;
+          const rectFiber = utils.getReactInstance($click).reactFiber;
           if (!rectFiber) {
             log.error("获取reactFiber失败");
             qmsg.default.error("获取reactFiber失败");
@@ -14381,7 +14449,7 @@
       log.info("覆盖视频卡片点击事件");
       const callback = (event, $click) => {
         domUtils.preventEvent(event);
-        const rectFiber = utils$1.getReactInstance($click).reactFiber;
+        const rectFiber = utils.getReactInstance($click).reactFiber;
         if (!rectFiber) {
           log.error("获取reactFiber失败");
           qmsg.default.error("获取reactFiber失败");
@@ -14412,7 +14480,7 @@
       log.info("覆盖视频卡片点击事件");
       const callback = (event, $click) => {
         domUtils.preventEvent(event);
-        const rectFiber = utils$1.getReactInstance($click).reactFiber;
+        const rectFiber = utils.getReactInstance($click).reactFiber;
         if (!rectFiber) {
           log.error("获取reactFiber失败");
           qmsg.default.error("获取reactFiber失败");
@@ -14460,7 +14528,7 @@
       }
     };
     const exportConfig = (
-      fileName = `${SCRIPT_NAME}_data-${utils$1.formatTime(Date.now(), "yyyy_MM_dd_HH_mm_ss")}.json`,
+      fileName = `${SCRIPT_NAME}_data-${utils.formatTime(Date.now(), "yyyy_MM_dd_HH_mm_ss")}.json`,
       fileData
     ) => {
       const exportToFile = (fileName, fileData) => {
@@ -14473,7 +14541,7 @@
             download: fileName,
           })
           .click();
-        utils$1.workerSetTimeout(() => {
+        utils.workerSetTimeout(() => {
           globalThis.URL.revokeObjectURL(blobUrl);
         }, 500);
       };
@@ -14534,7 +14602,7 @@
         }
       });
       domUtils.on($exportToClipboard, "click", async () => {
-        if (await utils$1.copy(fileData)) {
+        if (await utils.copy(fileData)) {
           qmsg.default.success(translateCallback("复制成功"));
           $alert.close();
         } else qmsg.default.error(translateCallback("复制失败"));
@@ -14639,7 +14707,7 @@
     <br>
     <a href="javascript:;" class="keyboard-oneClickClose">一键全部关闭</a>
     ${
-      utils$1.isNull(text)
+      utils.isNull(text)
         ? ""
         : `
       <br>
@@ -14796,7 +14864,7 @@
               return it.startsWith("__tea_sdk_ab_version_");
             });
             if (typeof abTestConfigKey === "string")
-              abTestConfigText = JSON.stringify(utils$1.toJSON(window.localStorage.getItem(abTestConfigKey)), null, 2);
+              abTestConfigText = JSON.stringify(utils.toJSON(window.localStorage.getItem(abTestConfigKey)), null, 2);
             $loading.close();
             if (typeof abTestConfigText === "string")
               UIDialogCode({
@@ -16447,7 +16515,7 @@
                     domUtils.on(
                       textarea,
                       ["input", "propertychange"],
-                      utils$1.debounce(function () {
+                      utils.debounce(function () {
                         DouYinLiveMessageFilter.set(textarea.value);
                         DouYinLiveMessageFilter.initRule();
                       }, 1e3)
@@ -16607,6 +16675,13 @@
                 type: "container",
                 views: [
                   UISwitch("显示UID", "dy-user-addShowUserUID", true, void 0, "在用户信息区域下方显示当前用户的uid"),
+                  UISwitch(
+                    "收藏音乐下载",
+                    "dy-user-music-download",
+                    true,
+                    void 0,
+                    "在用户主页「收藏-音乐」列表的每条音乐卡片右上角添加下载按钮（左键直接下载，右键打开解析弹窗）"
+                  ),
                 ],
               },
             ],
@@ -16899,7 +16974,7 @@
             "自动执行续火花的时间，可点击按钮进行时间重置",
             () => {
               const timeStamp = Panel.getValue("dy-chat-autoKeepTheSparkAlive-latestRunTimeStamp");
-              if (timeStamp) return utils$1.formatTime(timeStamp);
+              if (timeStamp) return utils.formatTime(timeStamp);
               return "无";
             },
             void 0,
